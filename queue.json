@@ -1,68 +1,88 @@
 {
  "items": [
   {
-   "file": "Coloros-OP60FFL1-16-1760951010663-AB-20251027-MysticGSI.zip",
-   "name": "ColorOS (OP60FFL1) · Mystic",
-   "status": "failure",
-   "run": "46147110737",
-   "started": "2026-11-28T12:59:07+00:00",
-   "finished": "2026-11-28T14:45:48+00:00"
-  },
-  {
-   "file": "Pixel-cheetah-16-14401865-AB-20251220-MysticGSI.zip",
-   "name": "Pixel (cheetah) · Mystic",
-   "status": "failure",
-   "run": "46147110737",
-   "started": "2026-11-28T12:57:57+00:00",
-   "finished": "2026-11-28T14:28:36+00:00"
-  },
-  {
-   "file": "Hyperos-popsicle-16-OS3.0.7.0.WPBCNXM-AB-20250926-MysticGSI.zip",
-   "name": "HyperOS (popsicle) · Mystic",
-   "status": "failure",
-   "run": "46147110737",
-   "started": "2026-11-28T12:59:01+00:00",
-   "finished": "2026-11-28T14:06:42+00:00"
-  },
-  {
-   "file": "Pixel-cheetah-16-14401865-AB-20251221-MysticGSI.zip",
-   "name": "Pixel (cheetah) · Mystic",
-   "status": "failure",
-   "run": "46147110737",
-   "started": "2026-11-28T12:58:46+00:00",
-   "finished": "2026-11-28T13:49:33+00:00"
-  },
-  {
-   "file": "Aluminium-quartz-CL2B.260330.037_MysticGSI.img.zip",
-   "name": "Aluminium (quartz) · Mystic",
-   "status": "failure",
-   "run": "46147110737",
-   "started": "2026-11-28T12:58:27+00:00",
-   "finished": "2026-11-28T13:06:38+00:00"
-  },
-  {
    "file": "Pixel-raven-17-16091614-AB-20260920-MysticGSI.zip",
    "name": "Pixel (raven) · Mystic",
-   "status": "failure",
-   "run": "46147110737",
-   "started": "2026-11-28T12:58:24+00:00",
-   "finished": "2026-11-28T13:06:35+00:00"
-  },
-  {
-   "file": "Pixel-arrow-16-15861848-AB-20260719-MysticGSI.zip",
-   "name": "Pixel (arrow) · Mystic",
-   "status": "failure",
-   "run": "46147110737",
-   "started": "2026-11-28T12:58:01+00:00",
-   "finished": "2026-11-28T13:06:13+00:00"
+   "status": "queued",
+   "run": "46266815989"
   },
   {
    "file": "Magicos-WKL-AN10-17-eng.root-AB-20260919-MysticGSI_rebuild.7z",
    "name": "MagicOS (WKL) · Mystic",
-   "status": "failure",
-   "run": "46147110737",
-   "started": "2026-11-28T12:57:59+00:00",
-   "finished": "2026-11-28T13:06:11+00:00"
+   "status": "queued",
+   "run": "46266815989"
+  },
+  {
+   "file": "Aluminium-quartz-CL2B.260330.037_MysticGSI.img.zip",
+   "name": "Aluminium (quartz) · Mystic",
+   "status": "queued",
+   "run": "46266815989"
+  },
+  {
+   "file": "Pixel-arrow-16-15861848-AB-20260719-MysticGSI.zip",
+   "name": "Pixel (arrow) · Mystic",
+   "status": "queued",
+   "run": "46266815989"
+  },
+  {
+   "file": "Pixel-raven-17-15063635-AB-20260327-MysticGSI.zip",
+   "name": "Pixel (raven) · Mystic",
+   "status": "queued",
+   "run": "46266815989"
+  },
+  {
+   "file": "Zuxos-TB322FC-16-TB322FC_CN_OPEN_USER_Q00041.1_W_ZUXOS_1.5.10.063_ST_260111-AB-20260114-MysticGSI.zip",
+   "name": "Zuxos (TB322FC) · Mystic",
+   "status": "queued",
+   "run": "46266815989"
+  },
+  {
+   "file": "Coloros-OP615EL1-16-1765357695451-AB-20251228-MysticGSI.zip",
+   "name": "ColorOS (OP615EL1) · Mystic",
+   "status": "queued",
+   "run": "46266815989"
+  },
+  {
+   "file": "Pixel-cheetah-16-14401865-AB-20251221-MysticGSI.zip",
+   "name": "Pixel (cheetah) · Mystic",
+   "status": "queued",
+   "run": "46266815989"
+  },
+  {
+   "file": "Pixel-cheetah-16-14401865-AB-20251220-MysticGSI.zip",
+   "name": "Pixel (cheetah) · Mystic",
+   "status": "queued",
+   "run": "46266815989"
+  },
+  {
+   "file": "Hyperos-fuxi-16-OS3.0.2.0.WMCCNXM-AB-20251210-MysticGSI.zip",
+   "name": "HyperOS (fuxi) · Mystic",
+   "status": "queued",
+   "run": "46266815989"
+  },
+  {
+   "file": "Coloros-OP60EDL1-16-1763036366485-AB-20251123-MysticGSI.zip",
+   "name": "ColorOS (OP60EDL1) · Mystic",
+   "status": "queued",
+   "run": "46266815989"
+  },
+  {
+   "file": "Coloros-OP60FFL1-16-1760951010663-AB-20251027-MysticGSI.zip",
+   "name": "ColorOS (OP60FFL1) · Mystic",
+   "status": "queued",
+   "run": "46266815989"
+  },
+  {
+   "file": "Hyperos-popsicle-16-OS3.0.7.0.WPBCNXM-AB-20250926-MysticGSI.zip",
+   "name": "HyperOS (popsicle) · Mystic",
+   "status": "queued",
+   "run": "46266815989"
+  },
+  {
+   "file": "Oxygenos-OP5D55L1-16-1744797430944-AB-20250915-MysticGSI.zip",
+   "name": "OxygenOS (OP5D55L1) · Mystic",
+   "status": "queued",
+   "run": "46266815989"
   },
   {
    "file": "Infinity-X-4.2-GSI_treble_arm64-ab-GAPPS-Official-20261127.img.xz",
@@ -71,54 +91,6 @@
    "run": "46147110737",
    "started": "2026-11-28T12:58:39+00:00",
    "finished": "2026-11-28T13:04:49+00:00"
-  },
-  {
-   "file": "Oxygenos-OP5D55L1-16-1744797430944-AB-20250915-MysticGSI.zip",
-   "name": "OxygenOS (OP5D55L1) · Mystic",
-   "status": "failure",
-   "run": "46147110737",
-   "started": "2026-11-28T12:59:11+00:00",
-   "finished": "2026-11-28T13:03:29+00:00"
-  },
-  {
-   "file": "Coloros-OP615EL1-16-1765357695451-AB-20251228-MysticGSI.zip",
-   "name": "ColorOS (OP615EL1) · Mystic",
-   "status": "failure",
-   "run": "46147110737",
-   "started": "2026-11-28T12:58:20+00:00",
-   "finished": "2026-11-28T13:01:15+00:00"
-  },
-  {
-   "file": "Zuxos-TB322FC-16-TB322FC_CN_OPEN_USER_Q00041.1_W_ZUXOS_1.5.10.063_ST_260111-AB-20260114-MysticGSI.zip",
-   "name": "Zuxos (TB322FC) · Mystic",
-   "status": "failure",
-   "run": "46147110737",
-   "started": "2026-11-28T12:58:51+00:00",
-   "finished": "2026-11-28T12:59:24+00:00"
-  },
-  {
-   "file": "Coloros-OP60EDL1-16-1763036366485-AB-20251123-MysticGSI.zip",
-   "name": "ColorOS (OP60EDL1) · Mystic",
-   "status": "failure",
-   "run": "46147110737",
-   "started": "2026-11-28T12:58:12+00:00",
-   "finished": "2026-11-28T12:59:05+00:00"
-  },
-  {
-   "file": "Pixel-raven-17-15063635-AB-20260327-MysticGSI.zip",
-   "name": "Pixel (raven) · Mystic",
-   "status": "failure",
-   "run": "46147110737",
-   "started": "2026-11-28T12:58:32+00:00",
-   "finished": "2026-11-28T12:58:59+00:00"
-  },
-  {
-   "file": "Hyperos-fuxi-16-OS3.0.2.0.WMCCNXM-AB-20251210-MysticGSI.zip",
-   "name": "HyperOS (fuxi) · Mystic",
-   "status": "failure",
-   "run": "46147110737",
-   "started": "2026-11-28T12:57:54+00:00",
-   "finished": "2026-11-28T12:57:58+00:00"
   },
   {
    "file": "BestGSI_Arm64_AB.img.xz",
@@ -153,6 +125,6 @@
    "finished": "2026-11-20T13:02:54+00:00"
   }
  ],
- "updated": "2026-11-28T14:45:48+00:00",
- "run": "46147110737"
+ "updated": "2026-11-29T13:19:34+00:00",
+ "run": "46266815989"
 }
