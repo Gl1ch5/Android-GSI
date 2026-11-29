@@ -1,13 +1,6 @@
 {
  "items": [
   {
-   "file": "Pixel-cheetah-16-14401865-AB-20251221-MysticGSI.zip",
-   "name": "Pixel (cheetah) · Mystic",
-   "status": "in_progress",
-   "run": "46266815989",
-   "started": "2026-11-29T13:21:08+00:00"
-  },
-  {
    "file": "Pixel-cheetah-16-14401865-AB-20251220-MysticGSI.zip",
    "name": "Pixel (cheetah) · Mystic",
    "status": "in_progress",
@@ -20,6 +13,14 @@
    "status": "in_progress",
    "run": "46266815989",
    "started": "2026-11-29T13:21:27+00:00"
+  },
+  {
+   "file": "Pixel-cheetah-16-14401865-AB-20251221-MysticGSI.zip",
+   "name": "Pixel (cheetah) · Mystic",
+   "status": "failure",
+   "run": "46266815989",
+   "started": "2026-11-29T13:21:08+00:00",
+   "finished": "2026-11-29T13:39:59+00:00"
   },
   {
    "file": "Magicos-WKL-AN10-17-eng.root-AB-20260919-MysticGSI_rebuild.7z",
@@ -150,6 +151,6 @@
    "finished": "2026-11-20T13:02:54+00:00"
   }
  ],
- "updated": "2026-11-29T13:29:57+00:00",
+ "updated": "2026-11-29T13:39:59+00:00",
  "run": "46266815989"
 }
