@@ -8,13 +8,6 @@
    "started": "2026-12-01T22:36:07+00:00"
   },
   {
-   "file": "Mist-OS-5.2-GSI_treble_arm64-ab-GAPPS-Official-20261201.img.xz",
-   "name": "MistOS",
-   "status": "in_progress",
-   "run": "46761095203",
-   "started": "2026-12-01T22:35:33+00:00"
-  },
-  {
    "file": "Pixel-cheetah-16-14401865-AB-20251221-MysticGSI.zip",
    "name": "Pixel (cheetah) · Mystic",
    "status": "in_progress",
@@ -34,6 +27,14 @@
    "status": "in_progress",
    "run": "46761095203",
    "started": "2026-12-01T22:35:52+00:00"
+  },
+  {
+   "file": "Mist-OS-5.2-GSI_treble_arm64-ab-GAPPS-Official-20261201.img.xz",
+   "name": "MistOS",
+   "status": "success",
+   "run": "46761095203",
+   "started": "2026-12-01T22:35:33+00:00",
+   "finished": "2026-12-01T22:46:57+00:00"
   },
   {
    "file": "Pixel-raven-17-16091614-AB-20260920-MysticGSI.zip",
@@ -164,6 +165,6 @@
    "finished": "2026-11-20T13:02:54+00:00"
   }
  ],
- "updated": "2026-12-01T22:44:31+00:00",
+ "updated": "2026-12-01T22:46:57+00:00",
  "run": "46761095203"
 }
