@@ -59,8 +59,9 @@
   {
    "file": "Pixel-cheetah-16-14401865-AB-20251221-MysticGSI.zip",
    "name": "Pixel (cheetah) · Mystic",
-   "status": "queued",
-   "run": "46761095203"
+   "status": "in_progress",
+   "run": "46761095203",
+   "started": "2026-12-01T22:37:26+00:00"
   },
   {
    "file": "Pixel-cheetah-16-14401865-AB-20251220-MysticGSI.zip",
@@ -154,6 +155,6 @@
    "finished": "2026-11-20T13:02:54+00:00"
   }
  ],
- "updated": "2026-12-01T22:37:00+00:00",
+ "updated": "2026-12-01T22:37:26+00:00",
  "run": "46761095203"
 }
