@@ -26,6 +26,7 @@ Catalog with search, filters, live queue and ROM requests<br>
 | ROM | Version | Android | Size | Date | Download |
 |---|---|:---:|---:|---|:---:|
 | **MistOS** | 5.2 | 17 | 2.2 GB | 2026-12-01 | [⚡ .img](https://drive.google.com/open?id=1mYFE3BWQKkb_m4Kbk61XcUfngJ9U7rX5) · [⬇️ .gz](https://drive.google.com/open?id=19gQss6ofKuiHCEsbterPfHCNx88UCiom) |
+| **Evolution X** | 12.4 | 17 | 2.0 GB | 2026-12-01 | [⬇️ .gz](https://drive.google.com/open?id=1ICyamLkv3B5kqAWDx59zt4XOkDb9CH00) |
 | **Infinity X** | 4.2 | 17 | 2.1 GB | 2026-11-27 | [⚡ .img](https://drive.google.com/open?id=1UPtRnNYOKnkdRhgcv0YmHGDdSJ1e3VaJ) · [⬇️ .gz](https://drive.google.com/open?id=1mBzkzhfS-j2Qq92164zQt_BVoPZNwmKs) |
 | **Infinity X** | 4.2 | 17 | 2.1 GB | 2026-11-21 | [⚡ .img](https://drive.google.com/open?id=1tIwTjwLSrF69TFzbpegZQtgb2b6I2Y-Z) · [⬇️ .gz](https://drive.google.com/open?id=1BgGm6COPNKU6McYqNzFUUPbdbntUesNf) |
 | **BestGSI** | — | 17 | 0.9 GB | 2026-11-21 | [⚡ .img](https://drive.google.com/open?id=1BFNP0yNyiTJqk6YPmhBaq1eFOXmjDk7S) · [⬇️ .gz](https://drive.google.com/open?id=1091jKZ7Fxm_ABxQ0xkdwVs6icTpZQDBk) |
@@ -174,6 +175,7 @@ fastboot reboot
 | Прошивка | Версия | Android | Размер | Дата | Скачать |
 |---|---|:---:|---:|---|:---:|
 | **MistOS** | 5.2 | 17 | 2.2 GB | 2026-12-01 | [⚡ .img](https://drive.google.com/open?id=1mYFE3BWQKkb_m4Kbk61XcUfngJ9U7rX5) · [⬇️ .gz](https://drive.google.com/open?id=19gQss6ofKuiHCEsbterPfHCNx88UCiom) |
+| **Evolution X** | 12.4 | 17 | 2.0 GB | 2026-12-01 | [⬇️ .gz](https://drive.google.com/open?id=1ICyamLkv3B5kqAWDx59zt4XOkDb9CH00) |
 | **Infinity X** | 4.2 | 17 | 2.1 GB | 2026-11-27 | [⚡ .img](https://drive.google.com/open?id=1UPtRnNYOKnkdRhgcv0YmHGDdSJ1e3VaJ) · [⬇️ .gz](https://drive.google.com/open?id=1mBzkzhfS-j2Qq92164zQt_BVoPZNwmKs) |
 | **Infinity X** | 4.2 | 17 | 2.1 GB | 2026-11-21 | [⚡ .img](https://drive.google.com/open?id=1tIwTjwLSrF69TFzbpegZQtgb2b6I2Y-Z) · [⬇️ .gz](https://drive.google.com/open?id=1BgGm6COPNKU6McYqNzFUUPbdbntUesNf) |
 | **BestGSI** | — | 17 | 0.9 GB | 2026-11-21 | [⚡ .img](https://drive.google.com/open?id=1BFNP0yNyiTJqk6YPmhBaq1eFOXmjDk7S) · [⬇️ .gz](https://drive.google.com/open?id=1091jKZ7Fxm_ABxQ0xkdwVs6icTpZQDBk) |
