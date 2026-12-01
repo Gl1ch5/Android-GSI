@@ -33,8 +33,9 @@
   {
    "file": "Mist-OS-5.2-GSI_treble_arm64-ab-GAPPS-Official-20261201.img.xz",
    "name": "MistOS",
-   "status": "queued",
-   "run": "46761095203"
+   "status": "in_progress",
+   "run": "46761095203",
+   "started": "2026-12-01T22:35:33+00:00"
   },
   {
    "file": "Pixel-raven-17-15063635-AB-20260327-MysticGSI.zip",
@@ -138,6 +139,6 @@
    "finished": "2026-11-20T13:02:54+00:00"
   }
  ],
- "updated": "2026-12-01T22:35:30+00:00",
+ "updated": "2026-12-01T22:35:33+00:00",
  "run": "46761095203"
 }
