@@ -22,8 +22,9 @@
   {
    "file": "Pixel-arrow-16-15861848-AB-20260719-MysticGSI.zip",
    "name": "Pixel (arrow) · Mystic",
-   "status": "queued",
-   "run": "46761095203"
+   "status": "in_progress",
+   "run": "46761095203",
+   "started": "2026-12-01T22:36:00+00:00"
   },
   {
    "file": "Evox-12.4-GSI_treble_arm64-ab-GAPPS-Official-20261201.img.xz",
@@ -145,6 +146,6 @@
    "finished": "2026-11-20T13:02:54+00:00"
   }
  ],
- "updated": "2026-12-01T22:35:56+00:00",
+ "updated": "2026-12-01T22:36:00+00:00",
  "run": "46761095203"
 }
