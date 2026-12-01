@@ -1,13 +1,6 @@
 {
  "items": [
   {
-   "file": "Pixel-cheetah-16-14401865-AB-20251221-MysticGSI.zip",
-   "name": "Pixel (cheetah) · Mystic",
-   "status": "in_progress",
-   "run": "46761095203",
-   "started": "2026-12-01T22:37:26+00:00"
-  },
-  {
    "file": "Pixel-cheetah-16-14401865-AB-20251220-MysticGSI.zip",
    "name": "Pixel (cheetah) · Mystic",
    "status": "in_progress",
@@ -20,6 +13,14 @@
    "status": "in_progress",
    "run": "46761095203",
    "started": "2026-12-01T22:35:52+00:00"
+  },
+  {
+   "file": "Pixel-cheetah-16-14401865-AB-20251221-MysticGSI.zip",
+   "name": "Pixel (cheetah) · Mystic",
+   "status": "failure",
+   "run": "46761095203",
+   "started": "2026-12-01T22:37:26+00:00",
+   "finished": "2026-12-01T22:59:01+00:00"
   },
   {
    "file": "Evox-12.4-GSI_treble_arm64-ab-GAPPS-Official-20261201.img.xz",
@@ -166,6 +167,6 @@
    "finished": "2026-11-20T13:02:54+00:00"
   }
  ],
- "updated": "2026-12-01T22:47:05+00:00",
+ "updated": "2026-12-01T22:59:01+00:00",
  "run": "46761095203"
 }
