@@ -29,8 +29,9 @@
   {
    "file": "Evox-12.4-GSI_treble_arm64-ab-GAPPS-Official-20261201.img.xz",
    "name": "Evolution X",
-   "status": "queued",
-   "run": "46761095203"
+   "status": "in_progress",
+   "run": "46761095203",
+   "started": "2026-12-01T22:36:07+00:00"
   },
   {
    "file": "Mist-OS-5.2-GSI_treble_arm64-ab-GAPPS-Official-20261201.img.xz",
@@ -148,6 +149,6 @@
    "finished": "2026-11-20T13:02:54+00:00"
   }
  ],
- "updated": "2026-12-01T22:36:05+00:00",
+ "updated": "2026-12-01T22:36:07+00:00",
  "run": "46761095203"
 }
