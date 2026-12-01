@@ -1151,5 +1151,17 @@
     "raw_link": "https://drive.google.com/open?id=1UPtRnNYOKnkdRhgcv0YmHGDdSJ1e3VaJ",
     "raw_mb": 4203,
     "date": "2026-11-27"
+  },
+  "Doze-off/Mist-OS_gsi/2026-12-01/Mist-OS-5.2-GSI_treble_arm64-ab-GAPPS-Official-20261201.img.xz": {
+    "name": "MistOS",
+    "tag": "2026-12-01",
+    "file": "Mist-OS-5.2-GSI_treble_arm64-ab-GAPPS-Official-20261201.img.gz",
+    "src_file": "Mist-OS-5.2-GSI_treble_arm64-ab-GAPPS-Official-20261201.img.xz",
+    "android": "17",
+    "size_mb": 2272,
+    "link": "https://drive.google.com/open?id=19gQss6ofKuiHCEsbterPfHCNx88UCiom",
+    "raw_link": "https://drive.google.com/open?id=1mYFE3BWQKkb_m4Kbk61XcUfngJ9U7rX5",
+    "raw_mb": 4481,
+    "date": "2026-12-01"
   }
 }
