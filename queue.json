@@ -29,8 +29,9 @@
   {
    "file": "crDroid-13.1-GSI_treble_arm64-ab-GAPPS-20261202.img.xz",
    "name": "crDroid",
-   "status": "queued",
-   "run": "47030067098"
+   "status": "in_progress",
+   "run": "47030067098",
+   "started": "2026-12-03T03:47:09+00:00"
   },
   {
    "file": "Pixel-raven-17-15063635-AB-20260327-MysticGSI.zip",
@@ -150,6 +151,6 @@
    "finished": "2026-11-20T13:02:54+00:00"
   }
  ],
- "updated": "2026-12-03T03:47:03+00:00",
+ "updated": "2026-12-03T03:47:09+00:00",
  "run": "47030067098"
 }
