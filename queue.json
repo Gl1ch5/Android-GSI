@@ -41,13 +41,6 @@
    "started": "2026-12-03T03:47:26+00:00"
   },
   {
-   "file": "Zuxos-TB322FC-16-TB322FC_CN_OPEN_USER_Q00041.1_W_ZUXOS_1.5.10.063_ST_260111-AB-20260114-MysticGSI.zip",
-   "name": "Zuxos (TB322FC) · Mystic",
-   "status": "in_progress",
-   "run": "47030067098",
-   "started": "2026-12-03T03:46:58+00:00"
-  },
-  {
    "file": "Coloros-OP615EL1-16-1765357695451-AB-20251228-MysticGSI.zip",
    "name": "ColorOS (OP615EL1) · Mystic",
    "status": "queued",
@@ -98,6 +91,14 @@
    "name": "OxygenOS (OP5D55L1) · Mystic",
    "status": "queued",
    "run": "47030067098"
+  },
+  {
+   "file": "Zuxos-TB322FC-16-TB322FC_CN_OPEN_USER_Q00041.1_W_ZUXOS_1.5.10.063_ST_260111-AB-20260114-MysticGSI.zip",
+   "name": "Zuxos (TB322FC) · Mystic",
+   "status": "failure",
+   "run": "47030067098",
+   "started": "2026-12-03T03:46:58+00:00",
+   "finished": "2026-12-03T03:47:31+00:00"
   },
   {
    "file": "Evox-12.4-GSI_treble_arm64-ab-GAPPS-Official-20261201.img.xz",
@@ -156,6 +157,6 @@
    "finished": "2026-11-20T13:02:54+00:00"
   }
  ],
- "updated": "2026-12-03T03:47:28+00:00",
+ "updated": "2026-12-03T03:47:31+00:00",
  "run": "47030067098"
 }
