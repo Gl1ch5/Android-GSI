@@ -1,13 +1,6 @@
 {
  "items": [
   {
-   "file": "Pixel-raven-17-16091614-AB-20260920-MysticGSI.zip",
-   "name": "Pixel (raven) · Mystic",
-   "status": "in_progress",
-   "run": "47030067098",
-   "started": "2026-12-03T03:46:44+00:00"
-  },
-  {
    "file": "Magicos-WKL-AN10-17-eng.root-AB-20260919-MysticGSI_rebuild.7z",
    "name": "MagicOS (WKL) · Mystic",
    "status": "in_progress",
@@ -41,6 +34,14 @@
    "status": "in_progress",
    "run": "47030067098",
    "started": "2026-12-03T03:47:33+00:00"
+  },
+  {
+   "file": "Pixel-raven-17-16091614-AB-20260920-MysticGSI.zip",
+   "name": "Pixel (raven) · Mystic",
+   "status": "failure",
+   "run": "47030067098",
+   "started": "2026-12-03T03:46:44+00:00",
+   "finished": "2026-12-03T03:54:56+00:00"
   },
   {
    "file": "Hyperos-popsicle-16-OS3.0.7.0.WPBCNXM-AB-20250926-MysticGSI.zip",
@@ -171,6 +172,6 @@
    "finished": "2026-11-20T13:02:54+00:00"
   }
  ],
- "updated": "2026-12-03T03:53:35+00:00",
+ "updated": "2026-12-03T03:54:56+00:00",
  "run": "47030067098"
 }
