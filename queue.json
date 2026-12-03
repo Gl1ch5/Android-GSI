@@ -3,9 +3,10 @@
   {
    "file": "Coloros-OP60FFL1-16-1760951010663-AB-20251027-MysticGSI.zip",
    "name": "ColorOS (OP60FFL1) · Mystic",
-   "status": "in_progress",
+   "status": "failure",
    "run": "47030067098",
-   "started": "2026-12-03T03:47:33+00:00"
+   "started": "2026-12-03T03:47:33+00:00",
+   "finished": "2026-12-03T05:00:05+00:00"
   },
   {
    "file": "crDroid-13.1-GSI_treble_arm64-ab-GAPPS-20261202.img.xz",
@@ -176,6 +177,6 @@
    "finished": "2026-11-20T13:02:54+00:00"
   }
  ],
- "updated": "2026-12-03T04:58:25+00:00",
+ "updated": "2026-12-03T05:00:05+00:00",
  "run": "47030067098"
 }
