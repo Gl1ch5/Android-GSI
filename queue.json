@@ -61,13 +61,6 @@
    "run": "47271852700"
   },
   {
-   "file": "Hyperos-fuxi-16-OS3.0.2.0.WMCCNXM-AB-20251210-MysticGSI.zip",
-   "name": "HyperOS (fuxi) · Mystic",
-   "status": "in_progress",
-   "run": "47271852700",
-   "started": "2026-12-04T05:11:47+00:00"
-  },
-  {
    "file": "Coloros-OP60EDL1-16-1763036366485-AB-20251123-MysticGSI.zip",
    "name": "ColorOS (OP60EDL1) · Mystic",
    "status": "queued",
@@ -90,6 +83,14 @@
    "name": "OxygenOS (OP5D55L1) · Mystic",
    "status": "queued",
    "run": "47271852700"
+  },
+  {
+   "file": "Hyperos-fuxi-16-OS3.0.2.0.WMCCNXM-AB-20251210-MysticGSI.zip",
+   "name": "HyperOS (fuxi) · Mystic",
+   "status": "failure",
+   "run": "47271852700",
+   "started": "2026-12-04T05:11:47+00:00",
+   "finished": "2026-12-04T05:11:54+00:00"
   },
   {
    "file": "Evox-12.4-GSI_treble_arm64-ab-GAPPS-Official-20261201.img.xz",
@@ -148,6 +149,6 @@
    "finished": "2026-11-20T13:02:54+00:00"
   }
  ],
- "updated": "2026-12-04T05:11:47+00:00",
+ "updated": "2026-12-04T05:11:54+00:00",
  "run": "47271852700"
 }
