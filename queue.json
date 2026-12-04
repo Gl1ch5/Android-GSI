@@ -1,13 +1,6 @@
 {
  "items": [
   {
-   "file": "Pixel-arrow-16-15861848-AB-20260719-MysticGSI.zip",
-   "name": "Pixel (arrow) · Mystic",
-   "status": "in_progress",
-   "run": "47271852700",
-   "started": "2026-12-04T05:12:50+00:00"
-  },
-  {
    "file": "crDroid-13.1-GSI_treble_arm64-ab-GAPPS-20261202.img.xz",
    "name": "crDroid",
    "status": "in_progress",
@@ -20,6 +13,14 @@
    "status": "in_progress",
    "run": "47271852700",
    "started": "2026-12-04T05:12:08+00:00"
+  },
+  {
+   "file": "Pixel-arrow-16-15861848-AB-20260719-MysticGSI.zip",
+   "name": "Pixel (arrow) · Mystic",
+   "status": "failure",
+   "run": "47271852700",
+   "started": "2026-12-04T05:12:50+00:00",
+   "finished": "2026-12-04T05:21:02+00:00"
   },
   {
    "file": "Pixel-raven-17-16091614-AB-20260920-MysticGSI.zip",
@@ -174,6 +175,6 @@
    "finished": "2026-11-20T13:02:54+00:00"
   }
  ],
- "updated": "2026-12-04T05:20:42+00:00",
+ "updated": "2026-12-04T05:21:02+00:00",
  "run": "47271852700"
 }
