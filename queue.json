@@ -24,8 +24,9 @@
   {
    "file": "Pixel-arrow-16-15861848-AB-20260719-MysticGSI.zip",
    "name": "Pixel (arrow) · Mystic",
-   "status": "queued",
-   "run": "47271852700"
+   "status": "in_progress",
+   "run": "47271852700",
+   "started": "2026-12-04T05:12:50+00:00"
   },
   {
    "file": "crDroid-13.1-GSI_treble_arm64-ab-GAPPS-20261202.img.xz",
@@ -160,6 +161,6 @@
    "finished": "2026-11-20T13:02:54+00:00"
   }
  ],
- "updated": "2026-12-04T05:12:43+00:00",
+ "updated": "2026-12-04T05:12:50+00:00",
  "run": "47271852700"
 }
