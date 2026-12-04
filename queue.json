@@ -31,8 +31,9 @@
   {
    "file": "crDroid-13.1-GSI_treble_arm64-ab-GAPPS-20261202.img.xz",
    "name": "crDroid",
-   "status": "queued",
-   "run": "47271852700"
+   "status": "in_progress",
+   "run": "47271852700",
+   "started": "2026-12-04T05:13:14+00:00"
   },
   {
    "file": "Zuxos-TB322FC-16-TB322FC_CN_OPEN_USER_Q00041.1_W_ZUXOS_1.5.10.063_ST_260111-AB-20260114-MysticGSI.zip",
@@ -164,6 +165,6 @@
    "finished": "2026-11-20T13:02:54+00:00"
   }
  ],
- "updated": "2026-12-04T05:13:09+00:00",
+ "updated": "2026-12-04T05:13:14+00:00",
  "run": "47271852700"
 }
