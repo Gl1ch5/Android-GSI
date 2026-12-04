@@ -10,9 +10,10 @@
   {
    "file": "Coloros-OP60FFL1-16-1760951010663-AB-20251027-MysticGSI.zip",
    "name": "ColorOS (OP60FFL1) · Mystic",
-   "status": "in_progress",
+   "status": "failure",
    "run": "47271852700",
-   "started": "2026-12-04T05:12:08+00:00"
+   "started": "2026-12-04T05:12:08+00:00",
+   "finished": "2026-12-04T05:49:08+00:00"
   },
   {
    "file": "Pixel-arrow-16-15861848-AB-20260719-MysticGSI.zip",
@@ -175,6 +176,6 @@
    "finished": "2026-11-20T13:02:54+00:00"
   }
  ],
- "updated": "2026-12-04T05:21:02+00:00",
+ "updated": "2026-12-04T05:49:08+00:00",
  "run": "47271852700"
 }
