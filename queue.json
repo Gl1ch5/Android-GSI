@@ -36,13 +36,6 @@
    "started": "2026-12-04T05:13:14+00:00"
   },
   {
-   "file": "Pixel-cheetah-16-14401865-AB-20251221-MysticGSI.zip",
-   "name": "Pixel (cheetah) · Mystic",
-   "status": "in_progress",
-   "run": "47271852700",
-   "started": "2026-12-04T05:12:03+00:00"
-  },
-  {
    "file": "Pixel-cheetah-16-14401865-AB-20251220-MysticGSI.zip",
    "name": "Pixel (cheetah) · Mystic",
    "status": "in_progress",
@@ -62,6 +55,14 @@
    "status": "in_progress",
    "run": "47271852700",
    "started": "2026-12-04T05:13:00+00:00"
+  },
+  {
+   "file": "Pixel-cheetah-16-14401865-AB-20251221-MysticGSI.zip",
+   "name": "Pixel (cheetah) · Mystic",
+   "status": "failure",
+   "run": "47271852700",
+   "started": "2026-12-04T05:12:03+00:00",
+   "finished": "2026-12-04T05:15:23+00:00"
   },
   {
    "file": "Oxygenos-OP5D55L1-16-1744797430944-AB-20250915-MysticGSI.zip",
@@ -168,6 +169,6 @@
    "finished": "2026-11-20T13:02:54+00:00"
   }
  ],
- "updated": "2026-12-04T05:14:16+00:00",
+ "updated": "2026-12-04T05:15:23+00:00",
  "run": "47271852700"
 }
