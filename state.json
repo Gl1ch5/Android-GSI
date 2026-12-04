@@ -1175,5 +1175,17 @@
     "raw_link": "",
     "raw_mb": 0,
     "date": "2026-12-01"
+  },
+  "Doze-off/crdroid_gsi_treble/2026-12-02/crDroid-13.1-GSI_treble_arm64-ab-GAPPS-20261202.img.xz": {
+    "name": "crDroid",
+    "tag": "2026-12-02",
+    "file": "crDroid-13.1-GSI_treble_arm64-ab-GAPPS-20261202.img.gz",
+    "src_file": "crDroid-13.1-GSI_treble_arm64-ab-GAPPS-20261202.img.xz",
+    "android": "17",
+    "size_mb": 1685,
+    "link": "https://drive.google.com/open?id=101FD_ax9OW0APlIB1RDCYXT4zWcmNU0g",
+    "raw_link": "https://drive.google.com/open?id=1OOwP84Hk5f5h3N3DRCPZj_js-IkTY4ok",
+    "raw_mb": 3632,
+    "date": "2026-12-02"
   }
 }
