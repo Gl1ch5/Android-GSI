@@ -1187,5 +1187,17 @@
     "raw_link": "https://drive.google.com/open?id=1OOwP84Hk5f5h3N3DRCPZj_js-IkTY4ok",
     "raw_mb": 3632,
     "date": "2026-12-02"
+  },
+  "Doze-off/ProjectInfinity-X_gsi/2026-12-05/Infinity-X-4.3-GSI_treble_arm64-ab-GAPPS-Official-20261205.img.xz": {
+    "name": "Infinity X",
+    "tag": "2026-12-05",
+    "file": "Infinity-X-4.3-GSI_treble_arm64-ab-GAPPS-Official-20261205.img.gz",
+    "src_file": "Infinity-X-4.3-GSI_treble_arm64-ab-GAPPS-Official-20261205.img.xz",
+    "android": "17",
+    "size_mb": 2004,
+    "link": "https://drive.google.com/open?id=12c4xhLJipylLWeRF9iabeiSmr08fFle-",
+    "raw_link": "https://drive.google.com/open?id=1ZN2EpALv06hyIvaR4E6PnitgIz0wG-Iv",
+    "raw_mb": 3740,
+    "date": "2026-12-05"
   }
 }

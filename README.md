@@ -25,6 +25,7 @@ Catalog with search, filters, live queue and ROM requests<br>
 <!-- GSI-LIST-EN:START -->
 | ROM | Version | Android | Size | Date | Download |
 |---|---|:---:|---:|---|:---:|
+| **Infinity X** | 4.3 | 17 | 2.0 GB | 2026-12-05 | [⚡ .img](https://drive.google.com/open?id=1ZN2EpALv06hyIvaR4E6PnitgIz0wG-Iv) · [⬇️ .gz](https://drive.google.com/open?id=12c4xhLJipylLWeRF9iabeiSmr08fFle-) |
 | **crDroid** | 13.1 | 17 | 1.6 GB | 2026-12-02 | [⚡ .img](https://drive.google.com/open?id=1OOwP84Hk5f5h3N3DRCPZj_js-IkTY4ok) · [⬇️ .gz](https://drive.google.com/open?id=101FD_ax9OW0APlIB1RDCYXT4zWcmNU0g) |
 | **MistOS** | 5.2 | 17 | 2.2 GB | 2026-12-01 | [⚡ .img](https://drive.google.com/open?id=1mYFE3BWQKkb_m4Kbk61XcUfngJ9U7rX5) · [⬇️ .gz](https://drive.google.com/open?id=19gQss6ofKuiHCEsbterPfHCNx88UCiom) |
 | **Evolution X** | 12.4 | 17 | 2.0 GB | 2026-12-01 | [⬇️ .gz](https://drive.google.com/open?id=1ICyamLkv3B5kqAWDx59zt4XOkDb9CH00) |
@@ -175,6 +176,7 @@ fastboot reboot
 <!-- GSI-LIST-RU:START -->
 | Прошивка | Версия | Android | Размер | Дата | Скачать |
 |---|---|:---:|---:|---|:---:|
+| **Infinity X** | 4.3 | 17 | 2.0 GB | 2026-12-05 | [⚡ .img](https://drive.google.com/open?id=1ZN2EpALv06hyIvaR4E6PnitgIz0wG-Iv) · [⬇️ .gz](https://drive.google.com/open?id=12c4xhLJipylLWeRF9iabeiSmr08fFle-) |
 | **crDroid** | 13.1 | 17 | 1.6 GB | 2026-12-02 | [⚡ .img](https://drive.google.com/open?id=1OOwP84Hk5f5h3N3DRCPZj_js-IkTY4ok) · [⬇️ .gz](https://drive.google.com/open?id=101FD_ax9OW0APlIB1RDCYXT4zWcmNU0g) |
 | **MistOS** | 5.2 | 17 | 2.2 GB | 2026-12-01 | [⚡ .img](https://drive.google.com/open?id=1mYFE3BWQKkb_m4Kbk61XcUfngJ9U7rX5) · [⬇️ .gz](https://drive.google.com/open?id=19gQss6ofKuiHCEsbterPfHCNx88UCiom) |
 | **Evolution X** | 12.4 | 17 | 2.0 GB | 2026-12-01 | [⬇️ .gz](https://drive.google.com/open?id=1ICyamLkv3B5kqAWDx59zt4XOkDb9CH00) |
