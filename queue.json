@@ -36,13 +36,6 @@
    "started": "2026-12-05T13:17:46+00:00"
   },
   {
-   "file": "Infinity-X-4.3-GSI_treble_arm64-ab-GAPPS-Official-20261205.img.xz",
-   "name": "Infinity X",
-   "status": "in_progress",
-   "run": "47524072425",
-   "started": "2026-12-05T13:19:11+00:00"
-  },
-  {
    "file": "Derpfest-17.0-GSI_treble_arm64-ab-GAPPS-20261204.img.xz",
    "name": "DerpFest",
    "status": "in_progress",
@@ -83,6 +76,14 @@
    "status": "in_progress",
    "run": "47524072425",
    "started": "2026-12-05T13:17:49+00:00"
+  },
+  {
+   "file": "Infinity-X-4.3-GSI_treble_arm64-ab-GAPPS-Official-20261205.img.xz",
+   "name": "Infinity X",
+   "status": "success",
+   "run": "47524072425",
+   "started": "2026-12-05T13:19:11+00:00",
+   "finished": "2026-12-05T13:23:46+00:00"
   },
   {
    "file": "Coloros-OP60FFL1-16-1760951010663-AB-20251027-MysticGSI.zip",
@@ -189,6 +190,6 @@
    "finished": "2026-11-20T13:02:54+00:00"
   }
  ],
- "updated": "2026-12-05T13:21:29+00:00",
+ "updated": "2026-12-05T13:23:46+00:00",
  "run": "47524072425"
 }
