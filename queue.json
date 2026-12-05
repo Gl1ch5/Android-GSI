@@ -29,13 +29,6 @@
    "started": "2026-12-05T13:19:00+00:00"
   },
   {
-   "file": "Pixel-arrow-16-15861848-AB-20260719-MysticGSI.zip",
-   "name": "Pixel (arrow) · Mystic",
-   "status": "in_progress",
-   "run": "47524072425",
-   "started": "2026-12-05T13:17:46+00:00"
-  },
-  {
    "file": "Derpfest-17.0-GSI_treble_arm64-ab-GAPPS-20261204.img.xz",
    "name": "DerpFest",
    "status": "in_progress",
@@ -76,6 +69,14 @@
    "status": "in_progress",
    "run": "47524072425",
    "started": "2026-12-05T13:17:49+00:00"
+  },
+  {
+   "file": "Pixel-arrow-16-15861848-AB-20260719-MysticGSI.zip",
+   "name": "Pixel (arrow) · Mystic",
+   "status": "failure",
+   "run": "47524072425",
+   "started": "2026-12-05T13:17:46+00:00",
+   "finished": "2026-12-05T13:25:57+00:00"
   },
   {
    "file": "Infinity-X-4.3-GSI_treble_arm64-ab-GAPPS-Official-20261205.img.xz",
@@ -190,6 +191,6 @@
    "finished": "2026-11-20T13:02:54+00:00"
   }
  ],
- "updated": "2026-12-05T13:23:46+00:00",
+ "updated": "2026-12-05T13:25:57+00:00",
  "run": "47524072425"
 }
