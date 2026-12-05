@@ -39,8 +39,9 @@
   {
    "file": "Derpfest-17.0-GSI_treble_arm64-ab-GAPPS-20261204.img.xz",
    "name": "DerpFest",
-   "status": "queued",
-   "run": "47524072425"
+   "status": "in_progress",
+   "run": "47524072425",
+   "started": "2026-12-05T13:17:19+00:00"
   },
   {
    "file": "Pixel-raven-17-15063635-AB-20260327-MysticGSI.zip",
@@ -167,6 +168,6 @@
    "finished": "2026-11-20T13:02:54+00:00"
   }
  ],
- "updated": "2026-12-05T13:16:22+00:00",
+ "updated": "2026-12-05T13:17:19+00:00",
  "run": "47524072425"
 }
