@@ -1199,5 +1199,17 @@
     "raw_link": "https://drive.google.com/open?id=1ZN2EpALv06hyIvaR4E6PnitgIz0wG-Iv",
     "raw_mb": 3740,
     "date": "2026-12-05"
+  },
+  "Doze-off/Derpfest_treble/2026-12-04/Derpfest-17.0-GSI_treble_arm64-ab-GAPPS-20261204.img.xz": {
+    "name": "DerpFest",
+    "tag": "2026-12-04",
+    "file": "Derpfest-17.0-GSI_treble_arm64-ab-GAPPS-20261204.img.gz",
+    "src_file": "Derpfest-17.0-GSI_treble_arm64-ab-GAPPS-20261204.img.xz",
+    "android": "17",
+    "size_mb": 2296,
+    "link": "https://drive.google.com/open?id=11QOw6o3f5I342JDeL-_fEUSh2-DLMlug",
+    "raw_link": "https://drive.google.com/open?id=15LTKB7MGIWLuYHqbiAjg7ZFUG7cGDKuq",
+    "raw_mb": 4376,
+    "date": "2026-12-04"
   }
 }
