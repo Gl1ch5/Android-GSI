@@ -38,9 +38,10 @@
   {
    "file": "Oxygenos-OP5D55L1-16-1744797430944-AB-20250915-MysticGSI.zip",
    "name": "OxygenOS (OP5D55L1) · Mystic",
-   "status": "in_progress",
+   "status": "failure",
    "run": "47524072425",
-   "started": "2026-12-05T13:17:49+00:00"
+   "started": "2026-12-05T13:17:49+00:00",
+   "finished": "2026-12-05T13:27:02+00:00"
   },
   {
    "file": "Magicos-WKL-AN10-17-eng.root-AB-20260919-MysticGSI_rebuild.7z",
@@ -195,6 +196,6 @@
    "finished": "2026-11-20T13:02:54+00:00"
   }
  ],
- "updated": "2026-12-05T13:26:54+00:00",
+ "updated": "2026-12-05T13:27:02+00:00",
  "run": "47524072425"
 }
