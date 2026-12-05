@@ -71,8 +71,9 @@
   {
    "file": "Pixel-cheetah-16-14401865-AB-20251220-MysticGSI.zip",
    "name": "Pixel (cheetah) · Mystic",
-   "status": "queued",
-   "run": "47524072425"
+   "status": "in_progress",
+   "run": "47524072425",
+   "started": "2026-12-05T13:17:42+00:00"
   },
   {
    "file": "Hyperos-fuxi-16-OS3.0.2.0.WMCCNXM-AB-20251210-MysticGSI.zip",
@@ -170,6 +171,6 @@
    "finished": "2026-11-20T13:02:54+00:00"
   }
  ],
- "updated": "2026-12-05T13:17:40+00:00",
+ "updated": "2026-12-05T13:17:42+00:00",
  "run": "47524072425"
 }
