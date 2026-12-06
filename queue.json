@@ -1,13 +1,6 @@
 {
  "items": [
   {
-   "file": "Aluminium-quartz-CL2B.260330.037_MysticGSI.img.zip",
-   "name": "Aluminium (quartz) · Mystic",
-   "status": "in_progress",
-   "run": "47654740506",
-   "started": "2026-12-06T13:26:25+00:00"
-  },
-  {
    "file": "Pixel-cheetah-16-14401865-AB-20251221-MysticGSI.zip",
    "name": "Pixel (cheetah) · Mystic",
    "status": "in_progress",
@@ -34,6 +27,14 @@
    "status": "in_progress",
    "run": "47654740506",
    "started": "2026-12-06T13:26:08+00:00"
+  },
+  {
+   "file": "Aluminium-quartz-CL2B.260330.037_MysticGSI.img.zip",
+   "name": "Aluminium (quartz) · Mystic",
+   "status": "failure",
+   "run": "47654740506",
+   "started": "2026-12-06T13:26:25+00:00",
+   "finished": "2026-12-06T13:34:37+00:00"
   },
   {
    "file": "Magicos-WKL-AN10-17-eng.root-AB-20260919-MysticGSI_rebuild.7z",
@@ -196,6 +197,6 @@
    "finished": "2026-11-20T13:02:54+00:00"
   }
  ],
- "updated": "2026-12-06T13:34:24+00:00",
+ "updated": "2026-12-06T13:34:37+00:00",
  "run": "47654740506"
 }
