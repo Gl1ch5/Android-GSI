@@ -22,13 +22,6 @@
    "started": "2026-12-07T15:13:04+00:00"
   },
   {
-   "file": "Aluminium-quartz-CL2B.260330.037_MysticGSI.img.zip",
-   "name": "Aluminium (quartz) · Mystic",
-   "status": "in_progress",
-   "run": "47850864693",
-   "started": "2026-12-07T15:12:19+00:00"
-  },
-  {
    "file": "Pixel-arrow-16-15861848-AB-20260719-MysticGSI.zip",
    "name": "Pixel (arrow) · Mystic",
    "status": "in_progress",
@@ -55,6 +48,14 @@
    "status": "in_progress",
    "run": "47850864693",
    "started": "2026-12-07T15:12:49+00:00"
+  },
+  {
+   "file": "Aluminium-quartz-CL2B.260330.037_MysticGSI.img.zip",
+   "name": "Aluminium (quartz) · Mystic",
+   "status": "failure",
+   "run": "47850864693",
+   "started": "2026-12-07T15:12:19+00:00",
+   "finished": "2026-12-07T15:20:32+00:00"
   },
   {
    "file": "Oxygenos-OP5D55L1-16-1744797430944-AB-20250915-MysticGSI.zip",
@@ -193,6 +194,6 @@
    "finished": "2026-11-20T13:02:54+00:00"
   }
  ],
- "updated": "2026-12-07T15:19:40+00:00",
+ "updated": "2026-12-07T15:20:32+00:00",
  "run": "47850864693"
 }
