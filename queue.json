@@ -10,9 +10,10 @@
   {
    "file": "RisingOS-9.0-GSI_treble_arm64-ab-GAPPS-20261207.img.xz",
    "name": "RisingOS Revived",
-   "status": "in_progress",
+   "status": "success",
    "run": "48093840897",
-   "started": "2026-12-08T15:30:03+00:00"
+   "started": "2026-12-08T15:30:03+00:00",
+   "finished": "2026-12-08T15:42:38+00:00"
   },
   {
    "file": "Pixel-arrow-16-15861848-AB-20260719-MysticGSI.zip",
@@ -215,6 +216,6 @@
    "finished": "2026-11-20T13:02:54+00:00"
   }
  ],
- "updated": "2026-12-08T15:39:20+00:00",
+ "updated": "2026-12-08T15:42:38+00:00",
  "run": "48093840897"
 }
