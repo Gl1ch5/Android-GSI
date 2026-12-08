@@ -1223,5 +1223,17 @@
     "raw_link": "https://drive.google.com/open?id=14VCKajoPHklBbH99QD33bmCSxtJbGlxM",
     "raw_mb": 4243,
     "date": "2026-12-07"
+  },
+  "Doze-off/PixelOS_GSI_treble/2026-12-07/PixelOS-17.0-GSI_treble_arm64-ab-GAPPS-20261207.img.xz": {
+    "name": "PixelOS",
+    "tag": "2026-12-07",
+    "file": "PixelOS-17.0-GSI_treble_arm64-ab-GAPPS-20261207.img.gz",
+    "src_file": "PixelOS-17.0-GSI_treble_arm64-ab-GAPPS-20261207.img.xz",
+    "android": "17",
+    "size_mb": 2000,
+    "link": "https://drive.google.com/open?id=1FtkPKYfJKkAZA5WNST5fozQQUOWeRNcJ",
+    "raw_link": "https://drive.google.com/open?id=15e_H4Vw5NHyxXoaKE6hoSO5f6y-FCgxi",
+    "raw_mb": 3836,
+    "date": "2026-12-07"
   }
 }
