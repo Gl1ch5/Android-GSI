@@ -25,6 +25,7 @@ Catalog with search, filters, live queue and ROM requests<br>
 <!-- GSI-LIST-EN:START -->
 | ROM | Version | Android | Size | Date | Download |
 |---|---|:---:|---:|---|:---:|
+| **RisingOS Revived** | 9.0 | 17 | 2.1 GB | 2026-12-07 | [⚡ .img](https://drive.google.com/open?id=14VCKajoPHklBbH99QD33bmCSxtJbGlxM) · [⬇️ .gz](https://drive.google.com/open?id=1wkH0HMRbd6dqSkbIY4RlopcGuVr_kU7s) |
 | **Infinity X** | 4.3 | 17 | 2.0 GB | 2026-12-05 | [⚡ .img](https://drive.google.com/open?id=1ZN2EpALv06hyIvaR4E6PnitgIz0wG-Iv) · [⬇️ .gz](https://drive.google.com/open?id=12c4xhLJipylLWeRF9iabeiSmr08fFle-) |
 | **DerpFest** | 17.0 | 17 | 2.2 GB | 2026-12-04 | [⚡ .img](https://drive.google.com/open?id=15LTKB7MGIWLuYHqbiAjg7ZFUG7cGDKuq) · [⬇️ .gz](https://drive.google.com/open?id=11QOw6o3f5I342JDeL-_fEUSh2-DLMlug) |
 | **crDroid** | 13.1 | 17 | 1.6 GB | 2026-12-02 | [⚡ .img](https://drive.google.com/open?id=1OOwP84Hk5f5h3N3DRCPZj_js-IkTY4ok) · [⬇️ .gz](https://drive.google.com/open?id=101FD_ax9OW0APlIB1RDCYXT4zWcmNU0g) |
@@ -177,6 +178,7 @@ fastboot reboot
 <!-- GSI-LIST-RU:START -->
 | Прошивка | Версия | Android | Размер | Дата | Скачать |
 |---|---|:---:|---:|---|:---:|
+| **RisingOS Revived** | 9.0 | 17 | 2.1 GB | 2026-12-07 | [⚡ .img](https://drive.google.com/open?id=14VCKajoPHklBbH99QD33bmCSxtJbGlxM) · [⬇️ .gz](https://drive.google.com/open?id=1wkH0HMRbd6dqSkbIY4RlopcGuVr_kU7s) |
 | **Infinity X** | 4.3 | 17 | 2.0 GB | 2026-12-05 | [⚡ .img](https://drive.google.com/open?id=1ZN2EpALv06hyIvaR4E6PnitgIz0wG-Iv) · [⬇️ .gz](https://drive.google.com/open?id=12c4xhLJipylLWeRF9iabeiSmr08fFle-) |
 | **DerpFest** | 17.0 | 17 | 2.2 GB | 2026-12-04 | [⚡ .img](https://drive.google.com/open?id=15LTKB7MGIWLuYHqbiAjg7ZFUG7cGDKuq) · [⬇️ .gz](https://drive.google.com/open?id=11QOw6o3f5I342JDeL-_fEUSh2-DLMlug) |
 | **crDroid** | 13.1 | 17 | 1.6 GB | 2026-12-02 | [⚡ .img](https://drive.google.com/open?id=1OOwP84Hk5f5h3N3DRCPZj_js-IkTY4ok) · [⬇️ .gz](https://drive.google.com/open?id=101FD_ax9OW0APlIB1RDCYXT4zWcmNU0g) |

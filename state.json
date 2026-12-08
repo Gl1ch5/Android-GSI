@@ -1211,5 +1211,17 @@
     "raw_link": "https://drive.google.com/open?id=15LTKB7MGIWLuYHqbiAjg7ZFUG7cGDKuq",
     "raw_mb": 4376,
     "date": "2026-12-04"
+  },
+  "Doze-off/Rising-revived_treble/2026-12-07/RisingOS-9.0-GSI_treble_arm64-ab-GAPPS-20261207.img.xz": {
+    "name": "RisingOS Revived",
+    "tag": "2026-12-07",
+    "file": "RisingOS-9.0-GSI_treble_arm64-ab-GAPPS-20261207.img.gz",
+    "src_file": "RisingOS-9.0-GSI_treble_arm64-ab-GAPPS-20261207.img.xz",
+    "android": "17",
+    "size_mb": 2152,
+    "link": "https://drive.google.com/open?id=1wkH0HMRbd6dqSkbIY4RlopcGuVr_kU7s",
+    "raw_link": "https://drive.google.com/open?id=14VCKajoPHklBbH99QD33bmCSxtJbGlxM",
+    "raw_mb": 4243,
+    "date": "2026-12-07"
   }
 }
