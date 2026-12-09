@@ -35,13 +35,6 @@
    "started": "2026-12-09T17:56:28+00:00"
   },
   {
-   "file": "Coloros-OP615EL1-16-1765357695451-AB-20251228-MysticGSI.zip",
-   "name": "ColorOS (OP615EL1) · Mystic",
-   "status": "in_progress",
-   "run": "48367204295",
-   "started": "2026-12-09T17:56:23+00:00"
-  },
-  {
    "file": "Coloros-OP60EDL1-16-1763036366485-AB-20251123-MysticGSI.zip",
    "name": "ColorOS (OP60EDL1) · Mystic",
    "status": "in_progress",
@@ -54,6 +47,14 @@
    "status": "in_progress",
    "run": "48367204295",
    "started": "2026-12-09T17:56:21+00:00"
+  },
+  {
+   "file": "Coloros-OP615EL1-16-1765357695451-AB-20251228-MysticGSI.zip",
+   "name": "ColorOS (OP615EL1) · Mystic",
+   "status": "failure",
+   "run": "48367204295",
+   "started": "2026-12-09T17:56:23+00:00",
+   "finished": "2026-12-09T17:57:15+00:00"
   },
   {
    "file": "Zuxos-TB322FC-16-TB322FC_CN_OPEN_USER_Q00041.1_W_ZUXOS_1.5.10.063_ST_260111-AB-20260114-MysticGSI.zip",
@@ -208,6 +209,6 @@
    "finished": "2026-11-20T13:02:54+00:00"
   }
  ],
- "updated": "2026-12-09T17:56:47+00:00",
+ "updated": "2026-12-09T17:57:15+00:00",
  "run": "48367204295"
 }
