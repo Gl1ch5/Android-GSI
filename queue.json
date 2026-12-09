@@ -29,8 +29,9 @@
   {
    "file": "Pixel-arrow-16-15861848-AB-20260719-MysticGSI.zip",
    "name": "Pixel (arrow) · Mystic",
-   "status": "queued",
-   "run": "48367204295"
+   "status": "in_progress",
+   "run": "48367204295",
+   "started": "2026-12-09T17:56:28+00:00"
   },
   {
    "file": "Coloros-OP615EL1-16-1765357695451-AB-20251228-MysticGSI.zip",
@@ -205,6 +206,6 @@
    "finished": "2026-11-20T13:02:54+00:00"
   }
  ],
- "updated": "2026-12-09T17:56:23+00:00",
+ "updated": "2026-12-09T17:56:28+00:00",
  "run": "48367204295"
 }
