@@ -8,18 +8,19 @@
    "started": "2026-12-09T17:57:19+00:00"
   },
   {
-   "file": "Magicos-WKL-AN10-17-eng.root-AB-20260919-MysticGSI_rebuild.7z",
-   "name": "MagicOS (WKL) · Mystic",
-   "status": "in_progress",
-   "run": "48367204295",
-   "started": "2026-12-09T17:56:47+00:00"
-  },
-  {
    "file": "Coloros-OP60FFL1-16-1760951010663-AB-20251027-MysticGSI.zip",
    "name": "ColorOS (OP60FFL1) · Mystic",
    "status": "in_progress",
    "run": "48367204295",
    "started": "2026-12-09T17:56:21+00:00"
+  },
+  {
+   "file": "Magicos-WKL-AN10-17-eng.root-AB-20260919-MysticGSI_rebuild.7z",
+   "name": "MagicOS (WKL) · Mystic",
+   "status": "failure",
+   "run": "48367204295",
+   "started": "2026-12-09T17:56:47+00:00",
+   "finished": "2026-12-09T18:04:59+00:00"
   },
   {
    "file": "Pixel-arrow-16-15861848-AB-20260719-MysticGSI.zip",
@@ -214,6 +215,6 @@
    "finished": "2026-11-20T13:02:54+00:00"
   }
  ],
- "updated": "2026-12-09T18:04:39+00:00",
+ "updated": "2026-12-09T18:04:59+00:00",
  "run": "48367204295"
 }
