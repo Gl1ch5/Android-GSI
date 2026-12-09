@@ -32,13 +32,6 @@
    "run": "48367204295"
   },
   {
-   "file": "Pixel-raven-17-15063635-AB-20260327-MysticGSI.zip",
-   "name": "Pixel (raven) · Mystic",
-   "status": "in_progress",
-   "run": "48367204295",
-   "started": "2026-12-09T17:55:38+00:00"
-  },
-  {
    "file": "Zuxos-TB322FC-16-TB322FC_CN_OPEN_USER_Q00041.1_W_ZUXOS_1.5.10.063_ST_260111-AB-20260114-MysticGSI.zip",
    "name": "Zuxos (TB322FC) · Mystic",
    "status": "in_progress",
@@ -88,6 +81,14 @@
    "name": "OxygenOS (OP5D55L1) · Mystic",
    "status": "queued",
    "run": "48367204295"
+  },
+  {
+   "file": "Pixel-raven-17-15063635-AB-20260327-MysticGSI.zip",
+   "name": "Pixel (raven) · Mystic",
+   "status": "failure",
+   "run": "48367204295",
+   "started": "2026-12-09T17:55:38+00:00",
+   "finished": "2026-12-09T17:55:47+00:00"
   },
   {
    "file": "Pixel-cheetah-16-14401865-AB-20251221-MysticGSI.zip",
@@ -194,6 +195,6 @@
    "finished": "2026-11-20T13:02:54+00:00"
   }
  ],
- "updated": "2026-12-09T17:55:44+00:00",
+ "updated": "2026-12-09T17:55:47+00:00",
  "run": "48367204295"
 }
