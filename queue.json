@@ -38,8 +38,9 @@
   {
    "file": "Pixel-cheetah-16-14401865-AB-20251221-MysticGSI.zip",
    "name": "Pixel (cheetah) · Mystic",
-   "status": "queued",
-   "run": "48630254455"
+   "status": "in_progress",
+   "run": "48630254455",
+   "started": "2026-12-10T19:40:17+00:00"
   },
   {
    "file": "Coloros-OP60EDL1-16-1763036366485-AB-20251123-MysticGSI.zip",
@@ -220,6 +221,6 @@
    "finished": "2026-11-20T13:02:54+00:00"
   }
  ],
- "updated": "2026-12-10T19:40:03+00:00",
+ "updated": "2026-12-10T19:40:17+00:00",
  "run": "48630254455"
 }
