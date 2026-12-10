@@ -10,9 +10,10 @@
   {
    "file": "lineage-24.0-20261210-UNOFFICIAL-EXT4-arm64_buN4.img.xz",
    "name": "LineageOS 24 (eyzner)",
-   "status": "in_progress",
+   "status": "failure",
    "run": "48630254455",
-   "started": "2026-12-10T19:38:24+00:00"
+   "started": "2026-12-10T19:38:24+00:00",
+   "finished": "2026-12-10T19:48:09+00:00"
   },
   {
    "file": "Pixel-cheetah-18-17058340-AB-20261205-MysticGSI-adb-insecure.zip",
@@ -231,6 +232,6 @@
    "finished": "2026-11-20T13:02:54+00:00"
   }
  ],
- "updated": "2026-12-10T19:47:39+00:00",
+ "updated": "2026-12-10T19:48:09+00:00",
  "run": "48630254455"
 }
