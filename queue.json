@@ -8,13 +8,6 @@
    "started": "2026-12-10T19:39:27+00:00"
   },
   {
-   "file": "Magicos-WKL-AN10-17-eng.root-AB-20260919-MysticGSI_rebuild.7z",
-   "name": "MagicOS (WKL) · Mystic",
-   "status": "in_progress",
-   "run": "48630254455",
-   "started": "2026-12-10T19:39:18+00:00"
-  },
-  {
    "file": "lineage-24.0-20261210-UNOFFICIAL-EROFS-arm64_buNE.img.xz",
    "name": "LineageOS 24 (eyzner)",
    "status": "in_progress",
@@ -27,6 +20,14 @@
    "status": "in_progress",
    "run": "48630254455",
    "started": "2026-12-10T19:38:24+00:00"
+  },
+  {
+   "file": "Magicos-WKL-AN10-17-eng.root-AB-20260919-MysticGSI_rebuild.7z",
+   "name": "MagicOS (WKL) · Mystic",
+   "status": "failure",
+   "run": "48630254455",
+   "started": "2026-12-10T19:39:18+00:00",
+   "finished": "2026-12-10T19:47:30+00:00"
   },
   {
    "file": "Pixel-arrow-16-15861848-AB-20260719-MysticGSI.zip",
@@ -229,6 +230,6 @@
    "finished": "2026-11-20T13:02:54+00:00"
   }
  ],
- "updated": "2026-12-10T19:47:28+00:00",
+ "updated": "2026-12-10T19:47:30+00:00",
  "run": "48630254455"
 }
