@@ -1,13 +1,6 @@
 {
  "items": [
   {
-   "file": "Pixel-cheetah-18-17058340-AB-20261205-MysticGSI-adb-insecure.zip",
-   "name": "Pixel (cheetah) · Mystic",
-   "status": "in_progress",
-   "run": "48630254455",
-   "started": "2026-12-10T19:39:27+00:00"
-  },
-  {
    "file": "lineage-24.0-20261210-UNOFFICIAL-EROFS-arm64_buNE.img.xz",
    "name": "LineageOS 24 (eyzner)",
    "status": "in_progress",
@@ -20,6 +13,14 @@
    "status": "in_progress",
    "run": "48630254455",
    "started": "2026-12-10T19:38:24+00:00"
+  },
+  {
+   "file": "Pixel-cheetah-18-17058340-AB-20261205-MysticGSI-adb-insecure.zip",
+   "name": "Pixel (cheetah) · Mystic",
+   "status": "failure",
+   "run": "48630254455",
+   "started": "2026-12-10T19:39:27+00:00",
+   "finished": "2026-12-10T19:47:39+00:00"
   },
   {
    "file": "Magicos-WKL-AN10-17-eng.root-AB-20260919-MysticGSI_rebuild.7z",
@@ -230,6 +231,6 @@
    "finished": "2026-11-20T13:02:54+00:00"
   }
  ],
- "updated": "2026-12-10T19:47:30+00:00",
+ "updated": "2026-12-10T19:47:39+00:00",
  "run": "48630254455"
 }
