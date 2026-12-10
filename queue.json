@@ -99,8 +99,9 @@
   {
    "file": "lineage-24.0-20261210-UNOFFICIAL-EXT4-arm64_buN4.img.xz",
    "name": "LineageOS 24 (eyzner)",
-   "status": "queued",
-   "run": "48630254455"
+   "status": "in_progress",
+   "run": "48630254455",
+   "started": "2026-12-10T19:38:24+00:00"
   },
   {
    "file": "PixelOS-17.0-GSI_treble_arm64-ab-GAPPS-20261207.img.xz",
@@ -199,6 +200,6 @@
    "finished": "2026-11-20T13:02:54+00:00"
   }
  ],
- "updated": "2026-12-10T19:37:24+00:00",
+ "updated": "2026-12-10T19:38:24+00:00",
  "run": "48630254455"
 }
