@@ -84,8 +84,9 @@
   {
    "file": "lineage-24.0-20261210-UNOFFICIAL-EROFS-arm64_buNE.img.xz",
    "name": "LineageOS 24 (eyzner)",
-   "status": "queued",
-   "run": "48630254455"
+   "status": "in_progress",
+   "run": "48630254455",
+   "started": "2026-12-10T19:39:51+00:00"
   },
   {
    "file": "lineage-24.0-20261210-UNOFFICIAL-EXT4-arm64_buN4.img.xz",
@@ -215,6 +216,6 @@
    "finished": "2026-11-20T13:02:54+00:00"
   }
  ],
- "updated": "2026-12-10T19:39:41+00:00",
+ "updated": "2026-12-10T19:39:51+00:00",
  "run": "48630254455"
 }
