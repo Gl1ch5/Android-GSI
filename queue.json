@@ -15,18 +15,19 @@
    "started": "2026-12-11T20:50:14+00:00"
   },
   {
-   "file": "Aluminium-quartz-CL2B.260330.037_MysticGSI.img.zip",
-   "name": "Aluminium (quartz) · Mystic",
-   "status": "in_progress",
-   "run": "48872493464",
-   "started": "2026-12-11T20:49:48+00:00"
-  },
-  {
    "file": "lineage-24.0-20261210-UNOFFICIAL-EROFS-arm64_buNE.img.xz",
    "name": "LineageOS 24 (eyzner)",
    "status": "in_progress",
    "run": "48872493464",
    "started": "2026-12-11T20:49:32+00:00"
+  },
+  {
+   "file": "Aluminium-quartz-CL2B.260330.037_MysticGSI.img.zip",
+   "name": "Aluminium (quartz) · Mystic",
+   "status": "failure",
+   "run": "48872493464",
+   "started": "2026-12-11T20:49:48+00:00",
+   "finished": "2026-12-11T20:57:59+00:00"
   },
   {
    "file": "lineage-24.0-20261210-UNOFFICIAL-EXT4-arm64_buN4.img.xz",
@@ -229,6 +230,6 @@
    "finished": "2026-11-20T13:02:54+00:00"
   }
  ],
- "updated": "2026-12-11T20:57:48+00:00",
+ "updated": "2026-12-11T20:57:59+00:00",
  "run": "48872493464"
 }
