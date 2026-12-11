@@ -44,8 +44,9 @@
   {
    "file": "Coloros-OP615EL1-16-1765357695451-AB-20251228-MysticGSI.zip",
    "name": "ColorOS (OP615EL1) · Mystic",
-   "status": "queued",
-   "run": "48872493464"
+   "status": "in_progress",
+   "run": "48872493464",
+   "started": "2026-12-11T20:50:09+00:00"
   },
   {
    "file": "Coloros-OP60EDL1-16-1763036366485-AB-20251123-MysticGSI.zip",
@@ -219,6 +220,6 @@
    "finished": "2026-11-20T13:02:54+00:00"
   }
  ],
- "updated": "2026-12-11T20:50:08+00:00",
+ "updated": "2026-12-11T20:50:09+00:00",
  "run": "48872493464"
 }
