@@ -15,13 +15,6 @@
    "started": "2026-12-11T20:50:14+00:00"
   },
   {
-   "file": "Magicos-WKL-AN10-17-eng.root-AB-20260919-MysticGSI_rebuild.7z",
-   "name": "MagicOS (WKL) · Mystic",
-   "status": "in_progress",
-   "run": "48872493464",
-   "started": "2026-12-11T20:49:18+00:00"
-  },
-  {
    "file": "Aluminium-quartz-CL2B.260330.037_MysticGSI.img.zip",
    "name": "Aluminium (quartz) · Mystic",
    "status": "in_progress",
@@ -41,6 +34,14 @@
    "status": "in_progress",
    "run": "48872493464",
    "started": "2026-12-11T20:49:36+00:00"
+  },
+  {
+   "file": "Magicos-WKL-AN10-17-eng.root-AB-20260919-MysticGSI_rebuild.7z",
+   "name": "MagicOS (WKL) · Mystic",
+   "status": "failure",
+   "run": "48872493464",
+   "started": "2026-12-11T20:49:18+00:00",
+   "finished": "2026-12-11T20:57:30+00:00"
   },
   {
    "file": "Coloros-OP60EDL1-16-1763036366485-AB-20251123-MysticGSI.zip",
@@ -227,6 +228,6 @@
    "finished": "2026-11-20T13:02:54+00:00"
   }
  ],
- "updated": "2026-12-11T20:57:27+00:00",
+ "updated": "2026-12-11T20:57:30+00:00",
  "run": "48872493464"
 }
