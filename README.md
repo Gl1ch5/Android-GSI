@@ -25,6 +25,7 @@ Catalog with search, filters, live queue and ROM requests<br>
 <!-- GSI-LIST-EN:START -->
 | ROM | Version | Android | Size | Date | Download |
 |---|---|:---:|---:|---|:---:|
+| **LineageOS 24 (eyzner)** | LineageOS 24.0 | 17 | 1.5 GB | 2026-12-10 | [⚡ .img](https://drive.google.com/open?id=17G_0qSs3btdCWLKu0WOObf_yRAfC2AAm) · [⬇️ .gz](https://drive.google.com/open?id=1EAThoPm-T98isjS21DrtBo8yZc6rL64A) |
 | **RisingOS Revived** | 9.0 | 17 | 2.1 GB | 2026-12-07 | [⚡ .img](https://drive.google.com/open?id=14VCKajoPHklBbH99QD33bmCSxtJbGlxM) · [⬇️ .gz](https://drive.google.com/open?id=1wkH0HMRbd6dqSkbIY4RlopcGuVr_kU7s) |
 | **PixelOS** | 17.0 | 17 | 2.0 GB | 2026-12-07 | [⚡ .img](https://drive.google.com/open?id=15e_H4Vw5NHyxXoaKE6hoSO5f6y-FCgxi) · [⬇️ .gz](https://drive.google.com/open?id=1FtkPKYfJKkAZA5WNST5fozQQUOWeRNcJ) |
 | **Infinity X** | 4.3 | 17 | 2.0 GB | 2026-12-05 | [⚡ .img](https://drive.google.com/open?id=1ZN2EpALv06hyIvaR4E6PnitgIz0wG-Iv) · [⬇️ .gz](https://drive.google.com/open?id=12c4xhLJipylLWeRF9iabeiSmr08fFle-) |
@@ -179,6 +180,7 @@ fastboot reboot
 <!-- GSI-LIST-RU:START -->
 | Прошивка | Версия | Android | Размер | Дата | Скачать |
 |---|---|:---:|---:|---|:---:|
+| **LineageOS 24 (eyzner)** | LineageOS 24.0 | 17 | 1.5 GB | 2026-12-10 | [⚡ .img](https://drive.google.com/open?id=17G_0qSs3btdCWLKu0WOObf_yRAfC2AAm) · [⬇️ .gz](https://drive.google.com/open?id=1EAThoPm-T98isjS21DrtBo8yZc6rL64A) |
 | **RisingOS Revived** | 9.0 | 17 | 2.1 GB | 2026-12-07 | [⚡ .img](https://drive.google.com/open?id=14VCKajoPHklBbH99QD33bmCSxtJbGlxM) · [⬇️ .gz](https://drive.google.com/open?id=1wkH0HMRbd6dqSkbIY4RlopcGuVr_kU7s) |
 | **PixelOS** | 17.0 | 17 | 2.0 GB | 2026-12-07 | [⚡ .img](https://drive.google.com/open?id=15e_H4Vw5NHyxXoaKE6hoSO5f6y-FCgxi) · [⬇️ .gz](https://drive.google.com/open?id=1FtkPKYfJKkAZA5WNST5fozQQUOWeRNcJ) |
 | **Infinity X** | 4.3 | 17 | 2.0 GB | 2026-12-05 | [⚡ .img](https://drive.google.com/open?id=1ZN2EpALv06hyIvaR4E6PnitgIz0wG-Iv) · [⬇️ .gz](https://drive.google.com/open?id=12c4xhLJipylLWeRF9iabeiSmr08fFle-) |
