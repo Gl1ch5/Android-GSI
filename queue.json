@@ -51,13 +51,6 @@
    "run": "48872493464"
   },
   {
-   "file": "Pixel-cheetah-16-14401865-AB-20251220-MysticGSI.zip",
-   "name": "Pixel (cheetah) · Mystic",
-   "status": "in_progress",
-   "run": "48872493464",
-   "started": "2026-12-11T20:49:28+00:00"
-  },
-  {
    "file": "Coloros-OP60EDL1-16-1763036366485-AB-20251123-MysticGSI.zip",
    "name": "ColorOS (OP60EDL1) · Mystic",
    "status": "queued",
@@ -97,6 +90,14 @@
    "status": "in_progress",
    "run": "48872493464",
    "started": "2026-12-11T20:49:36+00:00"
+  },
+  {
+   "file": "Pixel-cheetah-16-14401865-AB-20251220-MysticGSI.zip",
+   "name": "Pixel (cheetah) · Mystic",
+   "status": "failure",
+   "run": "48872493464",
+   "started": "2026-12-11T20:49:28+00:00",
+   "finished": "2026-12-11T20:49:45+00:00"
   },
   {
    "file": "Hyperos-fuxi-16-OS3.0.2.0.WMCCNXM-AB-20251210-MysticGSI.zip",
@@ -211,6 +212,6 @@
    "finished": "2026-11-20T13:02:54+00:00"
   }
  ],
- "updated": "2026-12-11T20:49:42+00:00",
+ "updated": "2026-12-11T20:49:45+00:00",
  "run": "48872493464"
 }
