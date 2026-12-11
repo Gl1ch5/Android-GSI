@@ -29,13 +29,6 @@
    "started": "2026-12-11T20:49:48+00:00"
   },
   {
-   "file": "Coloros-OP60EDL1-16-1763036366485-AB-20251123-MysticGSI.zip",
-   "name": "ColorOS (OP60EDL1) · Mystic",
-   "status": "in_progress",
-   "run": "48872493464",
-   "started": "2026-12-11T20:50:25+00:00"
-  },
-  {
    "file": "lineage-24.0-20261210-UNOFFICIAL-EROFS-arm64_buNE.img.xz",
    "name": "LineageOS 24 (eyzner)",
    "status": "in_progress",
@@ -48,6 +41,14 @@
    "status": "in_progress",
    "run": "48872493464",
    "started": "2026-12-11T20:49:36+00:00"
+  },
+  {
+   "file": "Coloros-OP60EDL1-16-1763036366485-AB-20251123-MysticGSI.zip",
+   "name": "ColorOS (OP60EDL1) · Mystic",
+   "status": "failure",
+   "run": "48872493464",
+   "started": "2026-12-11T20:50:25+00:00",
+   "finished": "2026-12-11T20:57:27+00:00"
   },
   {
    "file": "Pixel-arrow-16-15861848-AB-20260719-MysticGSI.zip",
@@ -226,6 +227,6 @@
    "finished": "2026-11-20T13:02:54+00:00"
   }
  ],
- "updated": "2026-12-11T20:57:04+00:00",
+ "updated": "2026-12-11T20:57:27+00:00",
  "run": "48872493464"
 }
