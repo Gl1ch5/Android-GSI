@@ -1247,5 +1247,17 @@
     "raw_link": "https://drive.google.com/open?id=17G_0qSs3btdCWLKu0WOObf_yRAfC2AAm",
     "raw_mb": 2977,
     "date": "2026-12-10"
+  },
+  "eyzner/LineageOS-GSI/lineage-24.0-20261210/lineage-24.0-20261210-UNOFFICIAL-EROFS-arm64_buNE.img.xz": {
+    "name": "LineageOS 24 (eyzner)",
+    "tag": "lineage-24.0-20261210",
+    "file": "lineage-24.0-20261210-UNOFFICIAL-EROFS-arm64_buNE.img.gz",
+    "src_file": "lineage-24.0-20261210-UNOFFICIAL-EROFS-arm64_buNE.img.xz",
+    "android": "17",
+    "size_mb": 1581,
+    "link": "https://drive.google.com/open?id=1sATPOW4JYg_RDAQXBQGY8EOfQGe5Rvsw",
+    "raw_link": "https://drive.google.com/open?id=1ZZeEyaSM4gxCV-Q8TbovaEXYTP-8OJ2B",
+    "raw_mb": 2162,
+    "date": "2026-12-10"
   }
 }
