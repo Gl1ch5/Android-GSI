@@ -1,18 +1,19 @@
 {
  "items": [
   {
-   "file": "Pixel-raven-17-16091614-AB-20260920-MysticGSI.zip",
-   "name": "Pixel (raven) · Mystic",
-   "status": "in_progress",
-   "run": "49017039249",
-   "started": "2026-12-12T19:37:57+00:00"
-  },
-  {
    "file": "lineage-24.0-20261210-UNOFFICIAL-EROFS-arm64_buNE.img.xz",
    "name": "LineageOS 24 (eyzner)",
    "status": "in_progress",
    "run": "49017039249",
    "started": "2026-12-12T19:37:30+00:00"
+  },
+  {
+   "file": "Pixel-raven-17-16091614-AB-20260920-MysticGSI.zip",
+   "name": "Pixel (raven) · Mystic",
+   "status": "failure",
+   "run": "49017039249",
+   "started": "2026-12-12T19:37:57+00:00",
+   "finished": "2026-12-12T19:46:09+00:00"
   },
   {
    "file": "Pixel-arrow-16-15861848-AB-20260719-MysticGSI.zip",
@@ -231,6 +232,6 @@
    "finished": "2026-11-20T13:02:54+00:00"
   }
  ],
- "updated": "2026-12-12T19:46:00+00:00",
+ "updated": "2026-12-12T19:46:09+00:00",
  "run": "49017039249"
 }
