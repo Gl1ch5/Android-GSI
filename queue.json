@@ -3,9 +3,10 @@
   {
    "file": "Magicos-WKL-AN10-17-eng.root-AB-20260919-MysticGSI_rebuild.7z",
    "name": "MagicOS (WKL) · Mystic",
-   "status": "in_progress",
+   "status": "failure",
    "run": "49150484180",
-   "started": "2026-12-13T19:03:59+00:00"
+   "started": "2026-12-13T19:03:59+00:00",
+   "finished": "2026-12-13T19:12:11+00:00"
   },
   {
    "file": "Pixel-cheetah-18-17058340-AB-20261205-MysticGSI-adb-insecure.zip",
@@ -232,6 +233,6 @@
    "finished": "2026-11-20T13:02:54+00:00"
   }
  ],
- "updated": "2026-12-13T19:12:01+00:00",
+ "updated": "2026-12-13T19:12:11+00:00",
  "run": "49150484180"
 }
