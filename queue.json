@@ -56,8 +56,9 @@
   {
    "file": "Oxygenos-OP5D55L1-16-1744797430944-AB-20250915-MysticGSI.zip",
    "name": "OxygenOS (OP5D55L1) · Mystic",
-   "status": "queued",
-   "run": "49388669070"
+   "status": "in_progress",
+   "run": "49388669070",
+   "started": "2026-12-14T20:48:21+00:00"
   },
   {
    "file": "Coloros-OP60EDL1-16-1763036366485-AB-20251123-MysticGSI.zip",
@@ -220,6 +221,6 @@
    "finished": "2026-11-20T13:02:54+00:00"
   }
  ],
- "updated": "2026-12-14T20:48:11+00:00",
+ "updated": "2026-12-14T20:48:21+00:00",
  "run": "49388669070"
 }
