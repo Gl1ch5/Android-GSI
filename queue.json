@@ -55,13 +55,6 @@
    "started": "2026-12-16T15:23:31+00:00"
   },
   {
-   "file": "Coloros-OP60EDL1-16-1763036366485-AB-20251123-MysticGSI.zip",
-   "name": "ColorOS (OP60EDL1) · Mystic",
-   "status": "in_progress",
-   "run": "49831436014",
-   "started": "2026-12-16T15:23:28+00:00"
-  },
-  {
    "file": "Coloros-OP60FFL1-16-1760951010663-AB-20251027-MysticGSI.zip",
    "name": "ColorOS (OP60FFL1) · Mystic",
    "status": "queued",
@@ -72,6 +65,14 @@
    "name": "HyperOS (popsicle) · Mystic",
    "status": "queued",
    "run": "49831436014"
+  },
+  {
+   "file": "Coloros-OP60EDL1-16-1763036366485-AB-20251123-MysticGSI.zip",
+   "name": "ColorOS (OP60EDL1) · Mystic",
+   "status": "failure",
+   "run": "49831436014",
+   "started": "2026-12-16T15:23:28+00:00",
+   "finished": "2026-12-16T15:23:38+00:00"
   },
   {
    "file": "Oxygenos-OP5D55L1-16-1744797430944-AB-20250915-MysticGSI.zip",
@@ -218,6 +219,6 @@
    "finished": "2026-11-20T13:02:54+00:00"
   }
  ],
- "updated": "2026-12-16T15:23:34+00:00",
+ "updated": "2026-12-16T15:23:38+00:00",
  "run": "49831436014"
 }
