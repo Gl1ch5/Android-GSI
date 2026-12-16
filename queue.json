@@ -10,9 +10,10 @@
   {
    "file": "Magicos-WKL-AN10-17-eng.root-AB-20260919-MysticGSI_rebuild.7z",
    "name": "MagicOS (WKL) · Mystic",
-   "status": "in_progress",
+   "status": "failure",
    "run": "49831436014",
-   "started": "2026-12-16T15:23:05+00:00"
+   "started": "2026-12-16T15:23:05+00:00",
+   "finished": "2026-12-16T15:31:17+00:00"
   },
   {
    "file": "Pixel-raven-17-16091614-AB-20260920-MysticGSI.zip",
@@ -231,6 +232,6 @@
    "finished": "2026-11-20T13:02:54+00:00"
   }
  ],
- "updated": "2026-12-16T15:31:11+00:00",
+ "updated": "2026-12-16T15:31:17+00:00",
  "run": "49831436014"
 }
