@@ -56,8 +56,9 @@
   {
    "file": "Coloros-OP60EDL1-16-1763036366485-AB-20251123-MysticGSI.zip",
    "name": "ColorOS (OP60EDL1) · Mystic",
-   "status": "queued",
-   "run": "49831436014"
+   "status": "in_progress",
+   "run": "49831436014",
+   "started": "2026-12-16T15:23:28+00:00"
   },
   {
    "file": "Coloros-OP60FFL1-16-1760951010663-AB-20251027-MysticGSI.zip",
@@ -215,6 +216,6 @@
    "finished": "2026-11-20T13:02:54+00:00"
   }
  ],
- "updated": "2026-12-16T15:23:22+00:00",
+ "updated": "2026-12-16T15:23:28+00:00",
  "run": "49831436014"
 }
