@@ -3,9 +3,10 @@
   {
    "file": "Pixel-cheetah-18-17058340-AB-20261205-MysticGSI-adb-insecure.zip",
    "name": "Pixel (cheetah) · Mystic",
-   "status": "in_progress",
+   "status": "failure",
    "run": "49831436014",
-   "started": "2026-12-16T15:24:06+00:00"
+   "started": "2026-12-16T15:24:06+00:00",
+   "finished": "2026-12-16T15:32:18+00:00"
   },
   {
    "file": "Magicos-WKL-AN10-17-eng.root-AB-20260919-MysticGSI_rebuild.7z",
@@ -232,6 +233,6 @@
    "finished": "2026-11-20T13:02:54+00:00"
   }
  ],
- "updated": "2026-12-16T15:31:17+00:00",
+ "updated": "2026-12-16T15:32:18+00:00",
  "run": "49831436014"
 }
