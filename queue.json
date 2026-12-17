@@ -1,18 +1,19 @@
 {
  "items": [
   {
-   "file": "Pixel-cheetah-18-17058340-AB-20261205-MysticGSI-adb-insecure.zip",
-   "name": "Pixel (cheetah) · Mystic",
-   "status": "in_progress",
-   "run": "50036541403",
-   "started": "2026-12-17T10:58:30+00:00"
-  },
-  {
    "file": "Pixel-raven-17-16091614-AB-20260920-MysticGSI.zip",
    "name": "Pixel (raven) · Mystic",
    "status": "in_progress",
    "run": "50036541403",
    "started": "2026-12-17T10:58:49+00:00"
+  },
+  {
+   "file": "Pixel-cheetah-18-17058340-AB-20261205-MysticGSI-adb-insecure.zip",
+   "name": "Pixel (cheetah) · Mystic",
+   "status": "failure",
+   "run": "50036541403",
+   "started": "2026-12-17T10:58:30+00:00",
+   "finished": "2026-12-17T11:06:43+00:00"
   },
   {
    "file": "Pixel-arrow-16-15861848-AB-20260719-MysticGSI.zip",
@@ -231,6 +232,6 @@
    "finished": "2026-11-20T13:02:54+00:00"
   }
  ],
- "updated": "2026-12-17T11:06:35+00:00",
+ "updated": "2026-12-17T11:06:43+00:00",
  "run": "50036541403"
 }
