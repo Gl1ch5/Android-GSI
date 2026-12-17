@@ -44,13 +44,6 @@
    "run": "50036541403"
   },
   {
-   "file": "Coloros-OP615EL1-16-1765357695451-AB-20251228-MysticGSI.zip",
-   "name": "ColorOS (OP615EL1) · Mystic",
-   "status": "in_progress",
-   "run": "50036541403",
-   "started": "2026-12-17T10:57:41+00:00"
-  },
-  {
    "file": "Pixel-cheetah-16-14401865-AB-20251221-MysticGSI.zip",
    "name": "Pixel (cheetah) · Mystic",
    "status": "queued",
@@ -93,6 +86,14 @@
    "name": "OxygenOS (OP5D55L1) · Mystic",
    "status": "queued",
    "run": "50036541403"
+  },
+  {
+   "file": "Coloros-OP615EL1-16-1765357695451-AB-20251228-MysticGSI.zip",
+   "name": "ColorOS (OP615EL1) · Mystic",
+   "status": "failure",
+   "run": "50036541403",
+   "started": "2026-12-17T10:57:41+00:00",
+   "finished": "2026-12-17T10:57:52+00:00"
   },
   {
    "file": "lineage-24.0-20261210-UNOFFICIAL-EROFS-arm64_buNE.img.xz",
@@ -207,6 +208,6 @@
    "finished": "2026-11-20T13:02:54+00:00"
   }
  ],
- "updated": "2026-12-17T10:57:48+00:00",
+ "updated": "2026-12-17T10:57:52+00:00",
  "run": "50036541403"
 }
