@@ -17,9 +17,10 @@
   {
    "file": "Pixel-arrow-16-15861848-AB-20260719-MysticGSI.zip",
    "name": "Pixel (arrow) · Mystic",
-   "status": "in_progress",
+   "status": "failure",
    "run": "50036541403",
-   "started": "2026-12-17T10:58:25+00:00"
+   "started": "2026-12-17T10:58:25+00:00",
+   "finished": "2026-12-17T11:06:35+00:00"
   },
   {
    "file": "Magicos-WKL-AN10-17-eng.root-AB-20260919-MysticGSI_rebuild.7z",
@@ -230,6 +231,6 @@
    "finished": "2026-11-20T13:02:54+00:00"
   }
  ],
- "updated": "2026-12-17T11:06:07+00:00",
+ "updated": "2026-12-17T11:06:35+00:00",
  "run": "50036541403"
 }
