@@ -15,8 +15,9 @@
   {
    "file": "Magicos-WKL-AN10-17-eng.root-AB-20260919-MysticGSI_rebuild.7z",
    "name": "MagicOS (WKL) · Mystic",
-   "status": "queued",
-   "run": "50036541403"
+   "status": "in_progress",
+   "run": "50036541403",
+   "started": "2026-12-17T10:57:56+00:00"
   },
   {
    "file": "Aluminium-quartz-CL2B.260330.037_MysticGSI.img.zip",
@@ -209,6 +210,6 @@
    "finished": "2026-11-20T13:02:54+00:00"
   }
  ],
- "updated": "2026-12-17T10:57:55+00:00",
+ "updated": "2026-12-17T10:57:56+00:00",
  "run": "50036541403"
 }
