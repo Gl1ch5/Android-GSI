@@ -77,9 +77,10 @@
   {
    "file": "Hyperos-popsicle-16-OS3.0.7.0.WPBCNXM-AB-20250926-MysticGSI.zip",
    "name": "HyperOS (popsicle) · Mystic",
-   "status": "in_progress",
+   "status": "failure",
    "run": "50473609088",
-   "started": "2026-12-19T10:01:13+00:00"
+   "started": "2026-12-19T10:01:13+00:00",
+   "finished": "2026-12-19T10:02:06+00:00"
   },
   {
    "file": "Pixel-raven-17-15063635-AB-20260327-MysticGSI.zip",
@@ -218,6 +219,6 @@
    "finished": "2026-11-20T13:02:54+00:00"
   }
  ],
- "updated": "2026-12-19T10:02:04+00:00",
+ "updated": "2026-12-19T10:02:06+00:00",
  "run": "50473609088"
 }
