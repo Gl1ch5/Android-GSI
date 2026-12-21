@@ -61,18 +61,19 @@
    "started": "2026-12-21T11:46:14+00:00"
   },
   {
-   "file": "Hyperos-popsicle-16-OS3.0.7.0.WPBCNXM-AB-20250926-MysticGSI.zip",
-   "name": "HyperOS (popsicle) · Mystic",
-   "status": "in_progress",
-   "run": "50793284501",
-   "started": "2026-12-21T11:46:37+00:00"
-  },
-  {
    "file": "Oxygenos-OP5D55L1-16-1744797430944-AB-20250915-MysticGSI.zip",
    "name": "OxygenOS (OP5D55L1) · Mystic",
    "status": "in_progress",
    "run": "50793284501",
    "started": "2026-12-21T11:47:10+00:00"
+  },
+  {
+   "file": "Hyperos-popsicle-16-OS3.0.7.0.WPBCNXM-AB-20250926-MysticGSI.zip",
+   "name": "HyperOS (popsicle) · Mystic",
+   "status": "failure",
+   "run": "50793284501",
+   "started": "2026-12-21T11:46:37+00:00",
+   "finished": "2026-12-21T11:47:12+00:00"
   },
   {
    "file": "Coloros-OP615EL1-16-1765357695451-AB-20251228-MysticGSI.zip",
@@ -219,6 +220,6 @@
    "finished": "2026-11-20T13:02:54+00:00"
   }
  ],
- "updated": "2026-12-21T11:47:10+00:00",
+ "updated": "2026-12-21T11:47:12+00:00",
  "run": "50793284501"
 }
