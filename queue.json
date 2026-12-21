@@ -36,18 +36,19 @@
    "started": "2026-12-21T11:47:37+00:00"
   },
   {
-   "file": "Zuxos-TB322FC-16-TB322FC_CN_OPEN_USER_Q00041.1_W_ZUXOS_1.5.10.063_ST_260111-AB-20260114-MysticGSI.zip",
-   "name": "Zuxos (TB322FC) · Mystic",
-   "status": "in_progress",
-   "run": "50793284501",
-   "started": "2026-12-21T11:47:05+00:00"
-  },
-  {
    "file": "Pixel-cheetah-16-14401865-AB-20251221-MysticGSI.zip",
    "name": "Pixel (cheetah) · Mystic",
    "status": "in_progress",
    "run": "50793284501",
    "started": "2026-12-21T11:46:45+00:00"
+  },
+  {
+   "file": "Zuxos-TB322FC-16-TB322FC_CN_OPEN_USER_Q00041.1_W_ZUXOS_1.5.10.063_ST_260111-AB-20260114-MysticGSI.zip",
+   "name": "Zuxos (TB322FC) · Mystic",
+   "status": "failure",
+   "run": "50793284501",
+   "started": "2026-12-21T11:47:05+00:00",
+   "finished": "2026-12-21T11:47:50+00:00"
   },
   {
    "file": "Pixel-cheetah-16-14401865-AB-20251220-MysticGSI.zip",
@@ -226,6 +227,6 @@
    "finished": "2026-11-20T13:02:54+00:00"
   }
  ],
- "updated": "2026-12-21T11:47:46+00:00",
+ "updated": "2026-12-21T11:47:50+00:00",
  "run": "50793284501"
 }
