@@ -21,13 +21,6 @@
    "run": "51046136633"
   },
   {
-   "file": "Zuxos-TB322FC-16-TB322FC_CN_OPEN_USER_Q00041.1_W_ZUXOS_1.5.10.063_ST_260111-AB-20260114-MysticGSI.zip",
-   "name": "Zuxos (TB322FC) · Mystic",
-   "status": "in_progress",
-   "run": "51046136633",
-   "started": "2026-12-22T11:32:05+00:00"
-  },
-  {
    "file": "Coloros-OP615EL1-16-1765357695451-AB-20251228-MysticGSI.zip",
    "name": "ColorOS (OP615EL1) · Mystic",
    "status": "in_progress",
@@ -53,6 +46,14 @@
    "name": "HyperOS (popsicle) · Mystic",
    "status": "queued",
    "run": "51046136633"
+  },
+  {
+   "file": "Zuxos-TB322FC-16-TB322FC_CN_OPEN_USER_Q00041.1_W_ZUXOS_1.5.10.063_ST_260111-AB-20260114-MysticGSI.zip",
+   "name": "Zuxos (TB322FC) · Mystic",
+   "status": "failure",
+   "run": "51046136633",
+   "started": "2026-12-22T11:32:05+00:00",
+   "finished": "2026-12-22T11:32:38+00:00"
   },
   {
    "file": "Pixel-raven-17-16091614-AB-20260920-MysticGSI.zip",
@@ -223,6 +224,6 @@
    "finished": "2026-11-20T13:02:54+00:00"
   }
  ],
- "updated": "2026-12-22T11:32:34+00:00",
+ "updated": "2026-12-22T11:32:38+00:00",
  "run": "51046136633"
 }
