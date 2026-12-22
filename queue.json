@@ -37,8 +37,9 @@
   {
    "file": "Hyperos-popsicle-16-OS3.0.7.0.WPBCNXM-AB-20250926-MysticGSI.zip",
    "name": "HyperOS (popsicle) · Mystic",
-   "status": "queued",
-   "run": "51046136633"
+   "status": "in_progress",
+   "run": "51046136633",
+   "started": "2026-12-22T11:32:43+00:00"
   },
   {
    "file": "Coloros-OP615EL1-16-1765357695451-AB-20251228-MysticGSI.zip",
@@ -225,6 +226,6 @@
    "finished": "2026-11-20T13:02:54+00:00"
   }
  ],
- "updated": "2026-12-22T11:32:41+00:00",
+ "updated": "2026-12-22T11:32:43+00:00",
  "run": "51046136633"
 }
