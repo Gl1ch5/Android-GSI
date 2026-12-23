@@ -36,13 +36,6 @@
    "started": "2026-12-23T11:28:36+00:00"
   },
   {
-   "file": "Hyperos-popsicle-16-OS3.0.7.0.WPBCNXM-AB-20250926-MysticGSI.zip",
-   "name": "HyperOS (popsicle) · Mystic",
-   "status": "in_progress",
-   "run": "51320557739",
-   "started": "2026-12-23T11:28:39+00:00"
-  },
-  {
    "file": "lineage-21.0-20261220-UNOFFICIAL-arm64_bgN-vndklite-signed.img.gz",
    "name": "LineageOS GSI (AndyYan)",
    "status": "in_progress",
@@ -55,6 +48,14 @@
    "status": "in_progress",
    "run": "51320557739",
    "started": "2026-12-23T11:28:09+00:00"
+  },
+  {
+   "file": "Hyperos-popsicle-16-OS3.0.7.0.WPBCNXM-AB-20250926-MysticGSI.zip",
+   "name": "HyperOS (popsicle) · Mystic",
+   "status": "failure",
+   "run": "51320557739",
+   "started": "2026-12-23T11:28:39+00:00",
+   "finished": "2026-12-23T11:31:22+00:00"
   },
   {
    "file": "Pixel-raven-17-16091614-AB-20260920-MysticGSI.zip",
@@ -241,6 +242,6 @@
    "finished": "2026-11-20T13:02:54+00:00"
   }
  ],
- "updated": "2026-12-23T11:30:57+00:00",
+ "updated": "2026-12-23T11:31:22+00:00",
  "run": "51320557739"
 }
