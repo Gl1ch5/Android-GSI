@@ -26,6 +26,7 @@ Catalog with search, filters, live queue and ROM requests<br>
 | ROM | Version | Android | Size | Date | Download |
 |---|---|:---:|---:|---|:---:|
 | **LineageOS GSI (AndyYan)** | LineageOS 21.0 | 14 | 1.3 GB | 2026-12-20 | [⚡ .img](https://drive.google.com/open?id=1RKUXbHwPHdqDTCRm3smVfQShZuGaId6E) · [⬇️ .gz](https://drive.google.com/open?id=1X4NQ7fC0HxI-dOoXlNFljYCcPe9rumVJ) |
+| **LineageOS GSI (AndyYan)** | LineageOS 21.0 | 14 | 1.3 GB | 2026-12-20 | [⬇️ .gz](https://drive.google.com/open?id=11QzzPbIgKpzFZqUEzRrqgCggYRGfXPiD) |
 | **LineageOS 24 (eyzner)** | LineageOS 24.0 | 17 | 1.5 GB | 2026-12-10 | [⚡ .img](https://drive.google.com/open?id=17G_0qSs3btdCWLKu0WOObf_yRAfC2AAm) · [⬇️ .gz](https://drive.google.com/open?id=1EAThoPm-T98isjS21DrtBo8yZc6rL64A) |
 | **LineageOS 24 (eyzner)** | LineageOS 24.0 | 17 | 1.5 GB | 2026-12-10 | [⚡ .img](https://drive.google.com/open?id=1ZZeEyaSM4gxCV-Q8TbovaEXYTP-8OJ2B) · [⬇️ .gz](https://drive.google.com/open?id=1sATPOW4JYg_RDAQXBQGY8EOfQGe5Rvsw) |
 | **RisingOS Revived** | 9.0 | 17 | 2.1 GB | 2026-12-07 | [⚡ .img](https://drive.google.com/open?id=14VCKajoPHklBbH99QD33bmCSxtJbGlxM) · [⬇️ .gz](https://drive.google.com/open?id=1wkH0HMRbd6dqSkbIY4RlopcGuVr_kU7s) |
@@ -183,6 +184,7 @@ fastboot reboot
 | Прошивка | Версия | Android | Размер | Дата | Скачать |
 |---|---|:---:|---:|---|:---:|
 | **LineageOS GSI (AndyYan)** | LineageOS 21.0 | 14 | 1.3 GB | 2026-12-20 | [⚡ .img](https://drive.google.com/open?id=1RKUXbHwPHdqDTCRm3smVfQShZuGaId6E) · [⬇️ .gz](https://drive.google.com/open?id=1X4NQ7fC0HxI-dOoXlNFljYCcPe9rumVJ) |
+| **LineageOS GSI (AndyYan)** | LineageOS 21.0 | 14 | 1.3 GB | 2026-12-20 | [⬇️ .gz](https://drive.google.com/open?id=11QzzPbIgKpzFZqUEzRrqgCggYRGfXPiD) |
 | **LineageOS 24 (eyzner)** | LineageOS 24.0 | 17 | 1.5 GB | 2026-12-10 | [⚡ .img](https://drive.google.com/open?id=17G_0qSs3btdCWLKu0WOObf_yRAfC2AAm) · [⬇️ .gz](https://drive.google.com/open?id=1EAThoPm-T98isjS21DrtBo8yZc6rL64A) |
 | **LineageOS 24 (eyzner)** | LineageOS 24.0 | 17 | 1.5 GB | 2026-12-10 | [⚡ .img](https://drive.google.com/open?id=1ZZeEyaSM4gxCV-Q8TbovaEXYTP-8OJ2B) · [⬇️ .gz](https://drive.google.com/open?id=1sATPOW4JYg_RDAQXBQGY8EOfQGe5Rvsw) |
 | **RisingOS Revived** | 9.0 | 17 | 2.1 GB | 2026-12-07 | [⚡ .img](https://drive.google.com/open?id=14VCKajoPHklBbH99QD33bmCSxtJbGlxM) · [⬇️ .gz](https://drive.google.com/open?id=1wkH0HMRbd6dqSkbIY4RlopcGuVr_kU7s) |
