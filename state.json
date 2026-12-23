@@ -1259,5 +1259,17 @@
     "raw_link": "https://drive.google.com/open?id=1ZZeEyaSM4gxCV-Q8TbovaEXYTP-8OJ2B",
     "raw_mb": 2162,
     "date": "2026-12-10"
+  },
+  "andyyan-gsi/lineage-21-pre-qpr2-td/lineage-21.0-20261220-UNOFFICIAL-arm64_bgN-signed.img.gz": {
+    "name": "LineageOS GSI (AndyYan)",
+    "tag": "lineage-21-pre-qpr2-td",
+    "file": "lineage-21.0-20261220-UNOFFICIAL-arm64_bgN-signed.img.gz",
+    "src_file": "lineage-21.0-20261220-UNOFFICIAL-arm64_bgN-signed.img.gz",
+    "android": "14",
+    "size_mb": 1369,
+    "link": "https://drive.google.com/open?id=1X4NQ7fC0HxI-dOoXlNFljYCcPe9rumVJ",
+    "raw_link": "https://drive.google.com/open?id=1RKUXbHwPHdqDTCRm3smVfQShZuGaId6E",
+    "raw_mb": 3057,
+    "date": "2026-12-20"
   }
 }
