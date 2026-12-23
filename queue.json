@@ -103,8 +103,9 @@
   {
    "file": "lineage-21.0-20261220-UNOFFICIAL-arm64_bgN-signed.img.gz",
    "name": "LineageOS GSI (AndyYan)",
-   "status": "queued",
-   "run": "51320557739"
+   "status": "in_progress",
+   "run": "51320557739",
+   "started": "2026-12-23T11:28:09+00:00"
   },
   {
    "file": "lineage-24.0-20261210-UNOFFICIAL-EROFS-arm64_buNE.img.xz",
@@ -219,6 +220,6 @@
    "finished": "2026-11-20T13:02:54+00:00"
   }
  ],
- "updated": "2026-12-23T11:28:06+00:00",
+ "updated": "2026-12-23T11:28:09+00:00",
  "run": "51320557739"
 }
