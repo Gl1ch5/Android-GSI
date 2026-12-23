@@ -10,9 +10,10 @@
   {
    "file": "lineage-21.0-20261220-UNOFFICIAL-arm64_bgN-signed.img.gz",
    "name": "LineageOS GSI (AndyYan)",
-   "status": "in_progress",
+   "status": "success",
    "run": "51320557739",
-   "started": "2026-12-23T11:28:09+00:00"
+   "started": "2026-12-23T11:28:09+00:00",
+   "finished": "2026-12-23T12:16:39+00:00"
   },
   {
    "file": "Pixel-arrow-16-15861848-AB-20260719-MysticGSI.zip",
@@ -247,6 +248,6 @@
    "finished": "2026-11-20T13:02:54+00:00"
   }
  ],
- "updated": "2026-12-23T11:37:23+00:00",
+ "updated": "2026-12-23T12:16:39+00:00",
  "run": "51320557739"
 }
