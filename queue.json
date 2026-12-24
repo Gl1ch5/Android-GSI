@@ -42,13 +42,6 @@
    "started": "2026-12-24T11:28:04+00:00"
   },
   {
-   "file": "Hyperos-fuxi-16-OS3.0.2.0.WMCCNXM-AB-20251210-MysticGSI.zip",
-   "name": "HyperOS (fuxi) · Mystic",
-   "status": "in_progress",
-   "run": "51575020847",
-   "started": "2026-12-24T11:27:39+00:00"
-  },
-  {
    "file": "Coloros-OP60EDL1-16-1763036366485-AB-20251123-MysticGSI.zip",
    "name": "ColorOS (OP60EDL1) · Mystic",
    "status": "queued",
@@ -74,6 +67,14 @@
    "status": "in_progress",
    "run": "51575020847",
    "started": "2026-12-24T11:28:02+00:00"
+  },
+  {
+   "file": "Hyperos-fuxi-16-OS3.0.2.0.WMCCNXM-AB-20251210-MysticGSI.zip",
+   "name": "HyperOS (fuxi) · Mystic",
+   "status": "failure",
+   "run": "51575020847",
+   "started": "2026-12-24T11:27:39+00:00",
+   "finished": "2026-12-24T11:28:20+00:00"
   },
   {
    "file": "Pixel-arrow-16-15861848-AB-20260719-MysticGSI.zip",
@@ -236,6 +237,6 @@
    "finished": "2026-11-20T13:02:54+00:00"
   }
  ],
- "updated": "2026-12-24T11:28:18+00:00",
+ "updated": "2026-12-24T11:28:20+00:00",
  "run": "51575020847"
 }
