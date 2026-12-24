@@ -1,13 +1,6 @@
 {
  "items": [
   {
-   "file": "Pixel-cheetah-18-17058340-AB-20261205-MysticGSI-adb-insecure.zip",
-   "name": "Pixel (cheetah) · Mystic",
-   "status": "in_progress",
-   "run": "51575020847",
-   "started": "2026-12-24T11:27:49+00:00"
-  },
-  {
    "file": "Aluminium-quartz-CL2B.260330.037_MysticGSI.img.zip",
    "name": "Aluminium (quartz) · Mystic",
    "status": "in_progress",
@@ -62,6 +55,14 @@
    "status": "in_progress",
    "run": "51575020847",
    "started": "2026-12-24T11:28:02+00:00"
+  },
+  {
+   "file": "Pixel-cheetah-18-17058340-AB-20261205-MysticGSI-adb-insecure.zip",
+   "name": "Pixel (cheetah) · Mystic",
+   "status": "failure",
+   "run": "51575020847",
+   "started": "2026-12-24T11:27:49+00:00",
+   "finished": "2026-12-24T11:28:28+00:00"
   },
   {
    "file": "Zuxos-TB322FC-16-TB322FC_CN_OPEN_USER_Q00041.1_W_ZUXOS_1.5.10.063_ST_260111-AB-20260114-MysticGSI.zip",
@@ -240,6 +241,6 @@
    "finished": "2026-11-20T13:02:54+00:00"
   }
  ],
- "updated": "2026-12-24T11:28:25+00:00",
+ "updated": "2026-12-24T11:28:28+00:00",
  "run": "51575020847"
 }
