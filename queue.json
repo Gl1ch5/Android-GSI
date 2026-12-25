@@ -1,13 +1,6 @@
 {
  "items": [
   {
-   "file": "Magicos-WKL-AN10-17-eng.root-AB-20260919-MysticGSI_rebuild.7z",
-   "name": "MagicOS (WKL) · Mystic",
-   "status": "in_progress",
-   "run": "51777958556",
-   "started": "2026-12-25T11:32:11+00:00"
-  },
-  {
    "file": "Pixel-cheetah-16-14401865-AB-20251221-MysticGSI.zip",
    "name": "Pixel (cheetah) · Mystic",
    "status": "in_progress",
@@ -27,6 +20,14 @@
    "status": "in_progress",
    "run": "51777958556",
    "started": "2026-12-25T11:31:08+00:00"
+  },
+  {
+   "file": "Magicos-WKL-AN10-17-eng.root-AB-20260919-MysticGSI_rebuild.7z",
+   "name": "MagicOS (WKL) · Mystic",
+   "status": "failure",
+   "run": "51777958556",
+   "started": "2026-12-25T11:32:11+00:00",
+   "finished": "2026-12-25T11:35:11+00:00"
   },
   {
    "file": "Coloros-OP60FFL1-16-1760951010663-AB-20251027-MysticGSI.zip",
@@ -245,6 +246,6 @@
    "finished": "2026-11-20T13:02:54+00:00"
   }
  ],
- "updated": "2026-12-25T11:34:21+00:00",
+ "updated": "2026-12-25T11:35:11+00:00",
  "run": "51777958556"
 }
