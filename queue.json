@@ -99,8 +99,9 @@
   {
    "file": "Oxygenos-OP5D55L1-16-1744797430944-AB-20250915-MysticGSI.zip",
    "name": "OxygenOS (OP5D55L1) · Mystic",
-   "status": "queued",
-   "run": "51937708490"
+   "status": "in_progress",
+   "run": "51937708490",
+   "started": "2026-12-26T10:58:36+00:00"
   },
   {
    "file": "lineage-21.0-20261220-UNOFFICIAL-arm64_bgN-vndklite-signed.img.gz",
@@ -231,6 +232,6 @@
    "finished": "2026-11-20T13:02:54+00:00"
   }
  ],
- "updated": "2026-12-26T10:58:34+00:00",
+ "updated": "2026-12-26T10:58:36+00:00",
  "run": "51937708490"
 }
