@@ -9,8 +9,9 @@
   {
    "file": "Pixel-raven-17-16091614-AB-20260920-MysticGSI.zip",
    "name": "Pixel (raven) · Mystic",
-   "status": "queued",
-   "run": "51937708490"
+   "status": "in_progress",
+   "run": "51937708490",
+   "started": "2026-12-26T10:58:32+00:00"
   },
   {
    "file": "Magicos-WKL-AN10-17-eng.root-AB-20260919-MysticGSI_rebuild.7z",
@@ -229,6 +230,6 @@
    "finished": "2026-11-20T13:02:54+00:00"
   }
  ],
- "updated": "2026-12-26T10:58:30+00:00",
+ "updated": "2026-12-26T10:58:32+00:00",
  "run": "51937708490"
 }
