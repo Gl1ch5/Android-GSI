@@ -8,13 +8,6 @@
    "started": "2026-12-27T11:09:47+00:00"
   },
   {
-   "file": "Pixel-raven-17-16091614-AB-20260920-MysticGSI.zip",
-   "name": "Pixel (raven) · Mystic",
-   "status": "in_progress",
-   "run": "52099303116",
-   "started": "2026-12-27T11:09:05+00:00"
-  },
-  {
    "file": "Aluminium-quartz-CL2B.260330.037_MysticGSI.img.zip",
    "name": "Aluminium (quartz) · Mystic",
    "status": "in_progress",
@@ -75,6 +68,14 @@
    "status": "in_progress",
    "run": "52099303116",
    "started": "2026-12-27T11:09:26+00:00"
+  },
+  {
+   "file": "Pixel-raven-17-16091614-AB-20260920-MysticGSI.zip",
+   "name": "Pixel (raven) · Mystic",
+   "status": "failure",
+   "run": "52099303116",
+   "started": "2026-12-27T11:09:05+00:00",
+   "finished": "2026-12-27T11:10:13+00:00"
   },
   {
    "file": "Pixel-raven-17-15063635-AB-20260327-MysticGSI.zip",
@@ -245,6 +246,6 @@
    "finished": "2026-11-20T13:02:54+00:00"
   }
  ],
- "updated": "2026-12-27T11:10:12+00:00",
+ "updated": "2026-12-27T11:10:13+00:00",
  "run": "52099303116"
 }
