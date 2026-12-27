@@ -30,8 +30,9 @@
   {
    "file": "Pixel-arrow-16-15861848-AB-20260719-MysticGSI.zip",
    "name": "Pixel (arrow) · Mystic",
-   "status": "queued",
-   "run": "52099303116"
+   "status": "in_progress",
+   "run": "52099303116",
+   "started": "2026-12-27T11:09:51+00:00"
   },
   {
    "file": "BestGSI_17.0_ARM64_AB.img.xz",
@@ -239,6 +240,6 @@
    "finished": "2026-11-20T13:02:54+00:00"
   }
  ],
- "updated": "2026-12-27T11:09:47+00:00",
+ "updated": "2026-12-27T11:09:51+00:00",
  "run": "52099303116"
 }
