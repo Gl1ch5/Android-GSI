@@ -1283,5 +1283,17 @@
     "raw_link": "",
     "raw_mb": 0,
     "date": "2026-12-20"
+  },
+  "amintum/BestGSI/17_0/BestGSI_17.0_ARM64_AB.img.xz": {
+    "name": "BestGSI",
+    "tag": "17_0",
+    "file": "BestGSI_17.0_ARM64_AB.img.gz",
+    "src_file": "BestGSI_17.0_ARM64_AB.img.xz",
+    "android": "?",
+    "size_mb": 1245,
+    "link": "https://drive.google.com/open?id=1Tajmy130f-w1GgGoe48kih0ZPLcesUjW",
+    "raw_link": "",
+    "raw_mb": 0,
+    "date": "2026-12-25"
   }
 }

@@ -25,6 +25,7 @@ Catalog with search, filters, live queue and ROM requests<br>
 <!-- GSI-LIST-EN:START -->
 | ROM | Version | Android | Size | Date | Download |
 |---|---|:---:|---:|---|:---:|
+| **BestGSI** | 17.0 | ? | 1.2 GB | 2026-12-25 | [⬇️ .gz](https://drive.google.com/open?id=1Tajmy130f-w1GgGoe48kih0ZPLcesUjW) |
 | **LineageOS GSI (AndyYan)** | LineageOS 21.0 | 14 | 1.3 GB | 2026-12-20 | [⚡ .img](https://drive.google.com/open?id=1RKUXbHwPHdqDTCRm3smVfQShZuGaId6E) · [⬇️ .gz](https://drive.google.com/open?id=1X4NQ7fC0HxI-dOoXlNFljYCcPe9rumVJ) |
 | **LineageOS GSI (AndyYan)** | LineageOS 21.0 | 14 | 1.3 GB | 2026-12-20 | [⬇️ .gz](https://drive.google.com/open?id=11QzzPbIgKpzFZqUEzRrqgCggYRGfXPiD) |
 | **LineageOS 24 (eyzner)** | LineageOS 24.0 | 17 | 1.5 GB | 2026-12-10 | [⚡ .img](https://drive.google.com/open?id=17G_0qSs3btdCWLKu0WOObf_yRAfC2AAm) · [⬇️ .gz](https://drive.google.com/open?id=1EAThoPm-T98isjS21DrtBo8yZc6rL64A) |
@@ -183,6 +184,7 @@ fastboot reboot
 <!-- GSI-LIST-RU:START -->
 | Прошивка | Версия | Android | Размер | Дата | Скачать |
 |---|---|:---:|---:|---|:---:|
+| **BestGSI** | 17.0 | ? | 1.2 GB | 2026-12-25 | [⬇️ .gz](https://drive.google.com/open?id=1Tajmy130f-w1GgGoe48kih0ZPLcesUjW) |
 | **LineageOS GSI (AndyYan)** | LineageOS 21.0 | 14 | 1.3 GB | 2026-12-20 | [⚡ .img](https://drive.google.com/open?id=1RKUXbHwPHdqDTCRm3smVfQShZuGaId6E) · [⬇️ .gz](https://drive.google.com/open?id=1X4NQ7fC0HxI-dOoXlNFljYCcPe9rumVJ) |
 | **LineageOS GSI (AndyYan)** | LineageOS 21.0 | 14 | 1.3 GB | 2026-12-20 | [⬇️ .gz](https://drive.google.com/open?id=11QzzPbIgKpzFZqUEzRrqgCggYRGfXPiD) |
 | **LineageOS 24 (eyzner)** | LineageOS 24.0 | 17 | 1.5 GB | 2026-12-10 | [⚡ .img](https://drive.google.com/open?id=17G_0qSs3btdCWLKu0WOObf_yRAfC2AAm) · [⬇️ .gz](https://drive.google.com/open?id=1EAThoPm-T98isjS21DrtBo8yZc6rL64A) |
