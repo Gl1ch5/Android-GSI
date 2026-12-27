@@ -85,8 +85,9 @@
   {
    "file": "Oxygenos-OP5D55L1-16-1744797430944-AB-20250915-MysticGSI.zip",
    "name": "OxygenOS (OP5D55L1) · Mystic",
-   "status": "queued",
-   "run": "52099303116"
+   "status": "in_progress",
+   "run": "52099303116",
+   "started": "2026-12-27T11:09:26+00:00"
   },
   {
    "file": "Hyperos-fuxi-16-OS3.0.2.0.WMCCNXM-AB-20251210-MysticGSI.zip",
@@ -233,6 +234,6 @@
    "finished": "2026-11-20T13:02:54+00:00"
   }
  ],
- "updated": "2026-12-27T11:09:23+00:00",
+ "updated": "2026-12-27T11:09:26+00:00",
  "run": "52099303116"
 }
