@@ -3,9 +3,10 @@
   {
    "file": "BestGSI_17.0_ARM64_AB.img.xz",
    "name": "BestGSI",
-   "status": "in_progress",
+   "status": "success",
    "run": "52099303116",
-   "started": "2026-12-27T11:10:16+00:00"
+   "started": "2026-12-27T11:10:16+00:00",
+   "finished": "2026-12-27T11:18:52+00:00"
   },
   {
    "file": "Coloros-OP60FFL1-16-1760951010663-AB-20251027-MysticGSI.zip",
@@ -256,6 +257,6 @@
    "finished": "2026-11-20T13:02:54+00:00"
   }
  ],
- "updated": "2026-12-27T11:15:47+00:00",
+ "updated": "2026-12-27T11:18:52+00:00",
  "run": "52099303116"
 }
