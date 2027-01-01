@@ -28,18 +28,19 @@
    "started": "2027-01-01T12:47:24+00:00"
   },
   {
-   "file": "Pixel-cheetah-16-14401865-AB-20251220-MysticGSI.zip",
-   "name": "Pixel (cheetah) · Mystic",
-   "status": "in_progress",
-   "run": "53140272421",
-   "started": "2027-01-01T12:47:11+00:00"
-  },
-  {
    "file": "Hyperos-popsicle-16-OS3.0.7.0.WPBCNXM-AB-20250926-MysticGSI.zip",
    "name": "HyperOS (popsicle) · Mystic",
    "status": "in_progress",
    "run": "53140272421",
    "started": "2027-01-01T12:47:29+00:00"
+  },
+  {
+   "file": "Pixel-cheetah-16-14401865-AB-20251220-MysticGSI.zip",
+   "name": "Pixel (cheetah) · Mystic",
+   "status": "failure",
+   "run": "53140272421",
+   "started": "2027-01-01T12:47:11+00:00",
+   "finished": "2027-01-01T12:47:40+00:00"
   },
   {
    "file": "Coloros-OP60FFL1-16-1760951010663-AB-20251027-MysticGSI.zip",
@@ -250,6 +251,6 @@
    "finished": "2026-11-20T13:02:54+00:00"
   }
  ],
- "updated": "2027-01-01T12:47:35+00:00",
+ "updated": "2027-01-01T12:47:40+00:00",
  "run": "53140272421"
 }
