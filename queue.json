@@ -45,13 +45,6 @@
    "run": "53140272421"
   },
   {
-   "file": "Coloros-OP60EDL1-16-1763036366485-AB-20251123-MysticGSI.zip",
-   "name": "ColorOS (OP60EDL1) · Mystic",
-   "status": "in_progress",
-   "run": "53140272421",
-   "started": "2027-01-01T12:46:42+00:00"
-  },
-  {
    "file": "Coloros-OP60FFL1-16-1760951010663-AB-20251027-MysticGSI.zip",
    "name": "ColorOS (OP60FFL1) · Mystic",
    "status": "in_progress",
@@ -70,6 +63,14 @@
    "status": "in_progress",
    "run": "53140272421",
    "started": "2027-01-01T12:46:57+00:00"
+  },
+  {
+   "file": "Coloros-OP60EDL1-16-1763036366485-AB-20251123-MysticGSI.zip",
+   "name": "ColorOS (OP60EDL1) · Mystic",
+   "status": "failure",
+   "run": "53140272421",
+   "started": "2027-01-01T12:46:42+00:00",
+   "finished": "2027-01-01T12:47:02+00:00"
   },
   {
    "file": "Aluminium-quartz-CL2B.260330.037_MysticGSI.img.zip",
@@ -240,6 +241,6 @@
    "finished": "2026-11-20T13:02:54+00:00"
   }
  ],
- "updated": "2027-01-01T12:47:00+00:00",
+ "updated": "2027-01-01T12:47:02+00:00",
  "run": "53140272421"
 }
