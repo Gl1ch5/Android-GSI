@@ -7,13 +7,6 @@
    "run": "53290646357"
   },
   {
-   "file": "Pixel-raven-17-15063635-AB-20260327-MysticGSI.zip",
-   "name": "Pixel (raven) · Mystic",
-   "status": "in_progress",
-   "run": "53290646357",
-   "started": "2027-01-02T11:28:06+00:00"
-  },
-  {
    "file": "Pixel-cheetah-16-14401865-AB-20251220-MysticGSI.zip",
    "name": "Pixel (cheetah) · Mystic",
    "status": "queued",
@@ -31,6 +24,14 @@
    "status": "in_progress",
    "run": "53290646357",
    "started": "2027-01-02T11:27:46+00:00"
+  },
+  {
+   "file": "Pixel-raven-17-15063635-AB-20260327-MysticGSI.zip",
+   "name": "Pixel (raven) · Mystic",
+   "status": "failure",
+   "run": "53290646357",
+   "started": "2027-01-02T11:28:06+00:00",
+   "finished": "2027-01-02T11:28:09+00:00"
   },
   {
    "file": "Pixel-cheetah-16-14401865-AB-20251221-MysticGSI.zip",
@@ -249,6 +250,6 @@
    "finished": "2026-11-20T13:02:54+00:00"
   }
  ],
- "updated": "2027-01-02T11:28:06+00:00",
+ "updated": "2027-01-02T11:28:09+00:00",
  "run": "53290646357"
 }
