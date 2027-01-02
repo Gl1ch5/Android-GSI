@@ -68,13 +68,6 @@
    "run": "53290646357"
   },
   {
-   "file": "Coloros-OP60EDL1-16-1763036366485-AB-20251123-MysticGSI.zip",
-   "name": "ColorOS (OP60EDL1) · Mystic",
-   "status": "in_progress",
-   "run": "53290646357",
-   "started": "2027-01-02T11:26:42+00:00"
-  },
-  {
    "file": "Coloros-OP60FFL1-16-1760951010663-AB-20251027-MysticGSI.zip",
    "name": "ColorOS (OP60FFL1) · Mystic",
    "status": "queued",
@@ -91,6 +84,14 @@
    "name": "OxygenOS (OP5D55L1) · Mystic",
    "status": "queued",
    "run": "53290646357"
+  },
+  {
+   "file": "Coloros-OP60EDL1-16-1763036366485-AB-20251123-MysticGSI.zip",
+   "name": "ColorOS (OP60EDL1) · Mystic",
+   "status": "failure",
+   "run": "53290646357",
+   "started": "2027-01-02T11:26:42+00:00",
+   "finished": "2027-01-02T11:26:49+00:00"
   },
   {
    "file": "BestGSI_17.0_ARM64_AB.img.xz",
@@ -229,6 +230,6 @@
    "finished": "2026-11-20T13:02:54+00:00"
   }
  ],
- "updated": "2027-01-02T11:26:46+00:00",
+ "updated": "2027-01-02T11:26:49+00:00",
  "run": "53290646357"
 }
