@@ -54,13 +54,6 @@
    "run": "53290646357"
   },
   {
-   "file": "Hyperos-fuxi-16-OS3.0.2.0.WMCCNXM-AB-20251210-MysticGSI.zip",
-   "name": "HyperOS (fuxi) · Mystic",
-   "status": "in_progress",
-   "run": "53290646357",
-   "started": "2027-01-02T11:27:38+00:00"
-  },
-  {
    "file": "Coloros-OP60FFL1-16-1760951010663-AB-20251027-MysticGSI.zip",
    "name": "ColorOS (OP60FFL1) · Mystic",
    "status": "queued",
@@ -71,6 +64,14 @@
    "name": "HyperOS (popsicle) · Mystic",
    "status": "queued",
    "run": "53290646357"
+  },
+  {
+   "file": "Hyperos-fuxi-16-OS3.0.2.0.WMCCNXM-AB-20251210-MysticGSI.zip",
+   "name": "HyperOS (fuxi) · Mystic",
+   "status": "failure",
+   "run": "53290646357",
+   "started": "2027-01-02T11:27:38+00:00",
+   "finished": "2027-01-02T11:27:43+00:00"
   },
   {
    "file": "Zuxos-TB322FC-16-TB322FC_CN_OPEN_USER_Q00041.1_W_ZUXOS_1.5.10.063_ST_260111-AB-20260114-MysticGSI.zip",
@@ -241,6 +242,6 @@
    "finished": "2026-11-20T13:02:54+00:00"
   }
  ],
- "updated": "2027-01-02T11:27:41+00:00",
+ "updated": "2027-01-02T11:27:43+00:00",
  "run": "53290646357"
 }
