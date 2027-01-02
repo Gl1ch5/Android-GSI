@@ -63,8 +63,9 @@
   {
    "file": "Hyperos-fuxi-16-OS3.0.2.0.WMCCNXM-AB-20251210-MysticGSI.zip",
    "name": "HyperOS (fuxi) · Mystic",
-   "status": "queued",
-   "run": "53290646357"
+   "status": "in_progress",
+   "run": "53290646357",
+   "started": "2027-01-02T11:27:38+00:00"
   },
   {
    "file": "Coloros-OP60FFL1-16-1760951010663-AB-20251027-MysticGSI.zip",
@@ -239,6 +240,6 @@
    "finished": "2026-11-20T13:02:54+00:00"
   }
  ],
- "updated": "2027-01-02T11:27:33+00:00",
+ "updated": "2027-01-02T11:27:38+00:00",
  "run": "53290646357"
 }
